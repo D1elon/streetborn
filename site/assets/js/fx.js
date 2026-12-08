@@ -156,34 +156,6 @@
     if (typed.endsWith('meow') || typed.endsWith('pspsps')) { typed = ''; zoomies(); }
   });
 
-  /* ------------------------------------------- the cat peeking over the footer */
-  const peek = $('.peek');
-  if (peek) {
-    const btn = $('button', peek);
-    if ('IntersectionObserver' in window) {
-      new IntersectionObserver(([e]) => peek.classList.toggle('is-up', e.isIntersecting), { rootMargin: '0px 0px -10% 0px' }).observe(peek);
-    } else peek.classList.add('is-up');
-    // eyes follow the cursor (or the last place you touched)
-    const look = (cx, cy) => {
-      if (!peek.classList.contains('is-up')) return;
-      const r = peek.getBoundingClientRect(), dx = cx - (r.left + r.width / 2), dy = cy - (r.top + r.height * 0.72);
-      const d = Math.hypot(dx, dy) || 1, k = Math.min(1, d / 200);
-      peek.style.setProperty('--px', (dx / d * 7.5 * k).toFixed(1) + 'px');
-      peek.style.setProperty('--py', (dy / d * 1.8 * k).toFixed(1) + 'px');
-    };
-    addEventListener('pointermove', (e) => look(e.clientX, e.clientY), { passive: true });
-    addEventListener('pointerdown', (e) => look(e.clientX, e.clientY), { passive: true });
-    const lines = ['mrow.', 'no touching.', 'pspsps yourself.', 'i live here now.'];
-    let boops = 0;
-    btn.addEventListener('click', () => {
-      buzz();
-      peek.classList.add('is-duck');
-      setTimeout(() => peek.classList.remove('is-duck'), 700);
-      boops++;
-      if (boops % 5 === 0) zoomies(); else toast(lines[(boops - 1) % lines.length]);
-    });
-  }
-
   /* ----------------------------- manifesto: words light up as you scroll past */
   const man = $('[data-words]');
   if (man && !reduced) {

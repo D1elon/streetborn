@@ -43,7 +43,7 @@ All of it lives in `site/assets/js/fx.js` and is optional: the site works withou
 - Cats page: "Surprise me" picks a random cat. Press `/` to jump to the search box.
 - Phones get a bottom tab bar (Cats / Shop / Donate / Foster / Bag), and cat + merch pop-ups become
   bottom sheets you can swipe down to close.
-- A cat peeks over the footer and watches the cursor. Boop it five times, or type `meow` anywhere, for zoomies.
+- Type `meow` anywhere (with a keyboard) for zoomies.
 - `site/manifest.webmanifest` + icons make "Add to Home Screen" look right.
 
 `tools/audit.js` is a dev-only layout checker (clipped text, overflow, tiny tap targets). It is not part

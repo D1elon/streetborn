@@ -258,7 +258,7 @@ h3{font:700 1.5rem/1.15 var(--gothic);letter-spacing:.01em}
 @media (min-width:860px){.hero__grid{grid-template-columns:1.25fr .75fr}.hero__copy{align-self:center}}
 @media (min-width:860px) and (max-height:740px){.hero__grid{padding-top:1.3rem}.hero h1{font-size:clamp(2.5rem,min(6.3vw,8.2vh),5.6rem)}.hero .lede{margin:1rem 0 1.4rem;font-size:1.1rem}.live{margin-bottom:.6rem}.hero__copy{padding-bottom:4.6rem}}
 @media (max-width:560px){.hero .lede{font-size:1.02rem;margin:1.1rem 0 1.4rem}.hero .btn-row{flex-wrap:nowrap;gap:.5rem}.hero .btn-row .btn{flex:1 1 auto;padding-inline:.7rem;white-space:nowrap}.hero .btn-row .btn svg{display:none}}
-@media (max-width:859px){.hero__stage{width:min(76%,350px);margin-top:.6rem}.hero__copy{padding-bottom:0}.hero__note{right:-14%;font-size:.9rem}.hero__note svg{width:58px}}
+@media (max-width:859px){.hero__stage{width:min(76%,350px);margin-top:.6rem;margin-bottom:-2.4rem}.hero__copy{padding-bottom:0}.hero__note{right:-14%;font-size:.9rem}.hero__note svg{width:58px}}
 
 /* word-rise headline */
 .rise .w{display:inline-block;overflow:hidden;vertical-align:top;padding:.3em .06em .26em;margin:-.3em -.06em -.26em}
@@ -548,8 +548,11 @@ main>section+section::before,.footer::before{content:"";position:absolute;left:0
   -webkit-mask:var(--torn) 0 0/260px 100% repeat-x;mask:var(--torn) 0 0/260px 100% repeat-x}
 
 /* ---------- hand-drawn underline ---------- */
-.scribble{position:relative;display:inline-block}
-.scribble::after{content:"";position:absolute;left:-3%;right:-3%;bottom:-.1em;height:.32em;background:var(--pink);pointer-events:none;clip-path:inset(0 100% 0 0);
+/* The line hangs from the text BASELINE: an empty inline-block's baseline is its bottom margin edge,
+   so the negative margin puts it just under the letters in every browser, whatever each one does
+   with this font's unusual metrics. Its margins cancel its width, so it takes up no room. */
+.scribble{display:inline-block;white-space:nowrap}
+.scribble::after{content:"";display:inline-block;vertical-align:baseline;width:106%;height:.3em;margin:0 -3% -.4em -103%;background:var(--pink);pointer-events:none;clip-path:inset(0 100% 0 0);
   -webkit-mask:var(--scribble) center/100% 100% no-repeat;mask:var(--scribble) center/100% 100% no-repeat}
 .rise .scribble::after{animation:scribble .8s var(--ease) 1.2s forwards}
 [data-reveal].in .scribble::after{animation:scribble .8s var(--ease) .45s forwards}
@@ -605,23 +608,6 @@ main>section+section::before,.footer::before{content:"";position:absolute;left:0
 
 /* ---------- rails: grab + drag with a mouse ---------- */
 @media (hover:hover) and (pointer:fine){.rail{cursor:grab}.rail.is-grabbing{cursor:grabbing;scroll-snap-type:none;scroll-behavior:auto}.rail.is-grabbing>*{pointer-events:none}}
-
-/* ---------- footer cat ---------- */
-.peek{position:absolute;right:clamp(1.1rem,9vw,8.5rem);bottom:calc(100% - 2px);z-index:1;width:clamp(104px,11vw,152px);aspect-ratio:200/120;overflow:hidden;pointer-events:none}
-.peek button{display:block;width:100%;height:100%;pointer-events:auto;transform:translateY(104%);transition:transform .75s var(--spring);-webkit-tap-highlight-color:transparent}
-.peek.is-up button{transform:none}
-.peek.is-duck button{transform:translateY(104%);transition:transform .22s var(--ease)}
-.peek svg{display:block;width:100%;height:100%;overflow:visible}
-.peek__fur{fill:#150c03;stroke:rgba(247,247,247,.16);stroke-width:1.5}
-.peek__inner{fill:var(--mauve)}
-.peek__iris{fill:#e3cf5c}
-.peek__pupil{fill:#150c03;transform:translate(var(--px,0px),var(--py,0px));transition:transform .12s linear}
-.peek__glint{fill:#fff}
-.peek__ear{transform-box:fill-box;transform-origin:50% 100%;transition:transform .3s var(--spring)}
-@media (hover:hover){.peek button:hover .peek__ear--l{transform:rotate(-9deg)}}
-@media (hover:hover){.peek button:hover .peek__ear--r{transform:rotate(9deg)}}
-.peek__eyes{transform-box:fill-box;transform-origin:center;animation:blink 6.2s infinite}
-@keyframes blink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.06)}}
 
 /* ---------- zoomies (easter egg) ---------- */
 .zoomies{position:fixed;inset:0;z-index:996;pointer-events:none;overflow:hidden}
