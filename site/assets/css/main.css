@@ -3,7 +3,8 @@
    Palette, fonts and voice carried over from streetborn.org
    ========================================================================== */
 
-@font-face{font-family:"Streetborn";src:url("../fonts/tan-twilight.woff2") format("woff2");font-weight:400;font-display:swap}
+/* display face: preloaded, and "block" so headlines never flash in a fallback font and then jump */
+@font-face{font-family:"Streetborn";src:url("../fonts/tan-twilight.woff2") format("woff2");font-weight:400;font-display:block}
 @font-face{font-family:"Grenze Gotisch";src:url("../fonts/grenze-gotisch-400.woff2") format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Grenze Gotisch";src:url("../fonts/grenze-gotisch-700.woff2") format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:"DM Sans";src:url("../fonts/dm-sans-300.woff2") format("woff2");font-weight:300;font-display:swap}
@@ -666,6 +667,13 @@ html{-webkit-tap-highlight-color:transparent}
   .toolbar .search{flex-basis:100%;max-width:none}
   @view-transition{navigation:none}
 }
+
+/* ---------- loading ---------- */
+/* intro animations wait for the display font (.ready is set in <head>), so they play once, in the right face */
+.js:not(.ready) .rise .w>span,.js:not(.ready) .rise .scribble::after,.js:not(.ready) .hero__copy>*,.js:not(.ready) .hero__note path{animation-play-state:paused}
+/* placeholders are as tall as the cards that replace them, so nothing below jumps when the data lands */
+.skel{margin-bottom:4.4rem}
+.skel[style]{margin-bottom:3.6rem}
 
 /* ---------- scroll-linked drift (progressive enhancement) ---------- */
 @supports (animation-timeline:scroll()){

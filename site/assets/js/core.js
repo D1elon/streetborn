@@ -249,13 +249,15 @@
   bag.render();
 
   /* -------------------------------------------------------------- cards */
+  // the second photo only shows on hover, so touch devices skip it (halves the photos a phone downloads)
+  const canHover = matchMedia('(hover:hover)').matches;
   const catCard = (c, i = 0) => {
     const age = ageOf(c);
     const tag = age.kitten ? 'kitten' : (c.intake && Date.now() / 1000 - c.intake < 21 * 86400 ? 'new' : '');
     return `<a class="cat" href="cats.html#cat/${esc(c.id)}" data-cat="${esc(c.id)}" data-cursor="meet ${esc(c.name)}" data-reveal style="--i:${i % 6};--tilt:${i % 2 ? 1 : -1}deg">
       <div class="cat__photo">${tag ? `<span class="cat__tag">${tag}</span>` : ''}
         ${c.photos[0] ? `<img src="${esc(c.photos[0])}" alt="${esc(c.name)}" loading="lazy" decoding="async">` : ''}
-        ${c.photos[1] ? `<img src="${esc(c.photos[1])}" alt="" loading="lazy" decoding="async">` : ''}
+        ${canHover && c.photos[1] ? `<img src="${esc(c.photos[1])}" alt="" loading="lazy" decoding="async">` : ''}
       </div>
       <div class="cat__name">${esc(c.name)}</div>
       <div class="cat__meta">${esc([c.sex !== 'Unknown' ? c.sex : '', age.text, c.color].filter(Boolean).join(' · '))}</div>
@@ -269,7 +271,7 @@
     return `<a class="product" href="shop.html#merch/${esc(p.handle)}" data-product="${esc(p.handle)}" data-cursor="quick view" data-reveal style="--i:${i % 6}">
       <div class="product__photo">${soldOut ? '<span class="product__tag">sold out</span>' : ''}
         <img src="${esc(shopImg(p.images[0], 700))}" alt="${esc(p.title)}" loading="lazy" decoding="async" width="700" height="700">
-        ${p.images[1] ? `<img src="${esc(shopImg(p.images[1], 700))}" alt="" loading="lazy" decoding="async" width="700" height="700">` : ''}
+        ${canHover && p.images[1] ? `<img src="${esc(shopImg(p.images[1], 700))}" alt="" loading="lazy" decoding="async" width="700" height="700">` : ''}
         <span class="product__add" aria-hidden="true">+</span>
       </div>
       <div class="product__title">${esc(p.title)}</div>

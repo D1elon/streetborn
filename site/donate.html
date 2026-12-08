@@ -16,12 +16,16 @@
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Streetborn">
-<link rel="dns-prefetch" href="https://new-s3.shelterluv.com">
+<link rel="preconnect" href="https://new-s3.shelterluv.com">
 <link rel="dns-prefetch" href="https://cdn.shopify.com">
 <link rel="preload" href="assets/fonts/tan-twilight.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/dm-sans-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/main.css?v=1796744712">
-<script>document.documentElement.className='js'</script>
+<link rel="preload" href="assets/fonts/grenze-gotisch-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/space-grotesk-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/space-grotesk-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/main.css?v=1796746076">
+<script>/* .ready = the display font is in, so the intro animations can start (never waits more than 1.8s) */
+(function(d){var e=d.documentElement,go=function(){e.classList.add('ready')};e.className='js';if(d.fonts&&d.fonts.load){d.fonts.load('1em Streetborn').then(go,go);setTimeout(go,1800)}else go()})(document)</script>
 </head>
 <body data-page="donate">
 <a class="skip" href="#main">Skip to content</a>
@@ -40,7 +44,7 @@
 
 <header class="header" id="top">
   <a class="brand" href="./" aria-label="Streetborn home">
-    <img src="assets/img/logo.webp" alt="" width="480" height="523">
+    <img src="assets/img/logo-sm.webp" alt="" width="132" height="144">
     <span>streetborn</span>
   </a>
   <nav class="nav" aria-label="Main">
@@ -196,7 +200,7 @@
 <dialog class="sheet" id="sheet"><div class="sheet__inner" data-sheet></div></dialog>
 <div class="toast" role="status" aria-live="polite" data-toast></div>
 
-<script src="assets/js/core.js?v=1796744712" defer></script>
-<script src="assets/js/fx.js?v=1796744712" defer></script>
+<script src="assets/js/core.js?v=1796746076" defer></script>
+<script src="assets/js/fx.js?v=1796746076" defer></script>
 </body>
 </html>
