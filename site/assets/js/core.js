@@ -26,6 +26,24 @@
   /** Shopify CDN can resize on the fly. */
   const shopImg = (src, w) => (src ? src + (src.includes('?') ? '&' : '?') + 'width=' + w : '');
 
+  /* ------------------------------------------------------- clean URLs */
+  // Some hosts (Cloudflare) serve cats.html at /cats and answer every "cats.html" link with a redirect:
+  // one wasted round trip per click. Once we have landed on such a URL we know the host does this,
+  // so for the rest of the visit links go straight to the short address. Other hosts are untouched.
+  let clean = false;
+  try {
+    clean = sessionStorage.getItem('sb-clean') === '1';
+    if (!clean && /^\/(.*\/)?[^./]+$/.test(location.pathname)) { clean = true; sessionStorage.setItem('sb-clean', '1'); }
+  } catch { /* storage blocked: links just keep their .html */ }
+  if (clean) {
+    const tidy = (e) => {
+      const a = e.target.closest && e.target.closest('a[href]');
+      const h = a && a.getAttribute('href');
+      if (h && /^[a-z0-9-]+\.html(?=$|[#?])/.test(h)) a.setAttribute('href', h.replace('.html', '').replace(/^index(?=$|[#?])/, './'));
+    };
+    ['pointerdown', 'touchstart', 'click'].forEach((t) => document.addEventListener(t, tidy, { capture: true, passive: true }));
+  }
+
   /* ---------------------------------------------------------------- nav */
   const header = $('.header');
   const burger = $('.burger');

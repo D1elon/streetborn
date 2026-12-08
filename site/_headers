@@ -1,0 +1,22 @@
+# Browser caching on Cloudflare (other hosts ignore this file).
+# Without it every file is re-checked with the server on every page view.
+# Pages (.html) are left alone, so edits to the site still show up straight away.
+
+# css + js carry a ?v=<build time> stamp, cat thumbnails are named after a hash: safe to keep for a year
+/assets/css/*
+  Cache-Control: public, max-age=31536000, immutable
+/assets/js/*
+  Cache-Control: public, max-age=31536000, immutable
+/assets/cats/*
+  Cache-Control: public, max-age=31536000, immutable
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# photos and icons: a week, then refreshed quietly in the background
+# (replace a photo under the same file name and visitors may see the old one for up to a week; a new file name shows at once)
+/assets/img/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+
+# cat / merch / event lists: reuse for 5 minutes, refresh in the background after that
+/data/*
+  Cache-Control: public, max-age=300, stale-while-revalidate=86400

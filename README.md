@@ -12,7 +12,8 @@ sync.py       python3 sync.py   -> refreshes site/data/cats.json + products.json
 
 ## Hosting
 
-- **Cloudflare Worker**: `wrangler.jsonc` serves the `site/` folder as static assets.
+- **Cloudflare Worker**: `wrangler.jsonc` serves the `site/` folder as static assets. `site/_headers` tells browsers how long
+  to keep fonts, scripts, photos and data, so pages after the first load from the phone's own cache.
 - **GitHub Pages**: `.github/workflows/pages.yml` publishes the same folder on every push to `main`.
 
 ## Preview locally
