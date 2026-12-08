@@ -45,6 +45,7 @@
   let lastY = scrollY, vel = 0;
   addEventListener('scroll', () => {
     const y = scrollY;
+    if (y < 0 || y > document.documentElement.scrollHeight - innerHeight) return; // rubber-band overscroll (iOS)
     vel = y - lastY;
     if (Math.abs(vel) > 4) header.classList.toggle('is-hidden', vel > 0 && y > 300 && burger.getAttribute('aria-expanded') !== 'true');
     lastY = y;
@@ -57,7 +58,15 @@
   const io = 'IntersectionObserver' in window
     ? new IntersectionObserver((entries) => entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px', threshold: 0.08 })
     : null;
-  const reveal = (root = document) => $$('[data-reveal]:not(.in)', root).forEach((el) => (io ? io.observe(el) : el.classList.add('in')));
+  // cards inside a sideways rail come in together when the rail arrives, not one by one as you swipe
+  const railIO = io ? new IntersectionObserver((entries) => entries.forEach((e) => { if (e.isIntersecting) { e.target.dataset.seen = '1'; $$('[data-reveal]', e.target).forEach((c) => c.classList.add('in')); railIO.unobserve(e.target); } }), { threshold: 0.08 }) : null;
+  const reveal = (root = document) => $$('[data-reveal]:not(.in)', root).forEach((el) => {
+    const rail = el.closest('.rail');
+    if (!io) el.classList.add('in');
+    else if (!rail) io.observe(el);
+    else if (rail.dataset.seen) el.classList.add('in');
+    else railIO.observe(rail);
+  });
   reveal();
 
   // split headline into rising words
@@ -85,7 +94,7 @@
     const track = $('.marquee__track', el);
     const base = track.innerHTML; const count = track.children.length;
     const fill = () => { track.innerHTML = base; const w = track.scrollWidth || 1; const n = Math.ceil((innerWidth * 2) / w) + 1; track.innerHTML = base.repeat(n); [...track.children].slice(count).forEach((c) => { c.setAttribute('aria-hidden', 'true'); c.tabIndex = -1; }); return w; };
-    return { el, track, w: fill(), fill, x: 0, speed: +el.dataset.speed || 50, dir: el.dataset.dir === 'right' ? 1 : -1, hold: false };
+    return { el, track, w: fill(), fill, vis: true, x: 0, speed: +el.dataset.speed || 50, dir: el.dataset.dir === 'right' ? 1 : -1, hold: false };
   });
   // linked marquees slow to a stop under the cursor / keyboard focus so the words are easy to hit
   marquees.forEach((m) => {
@@ -96,11 +105,18 @@
     m.el.addEventListener('focusout', () => { m.hold = false; m.stop = false; });
   });
   if (marquees.length && !reduced) {
+    // touch scrolling is fast and bursty, so the scroll "boost" is for mouse / trackpad only
+    const canBoost = matchMedia('(hover:hover) and (pointer:fine)').matches;
+    if ('IntersectionObserver' in window) {
+      const mio = new IntersectionObserver((entries) => entries.forEach((e) => { const m = marquees.find((x) => x.el === e.target); if (m) m.vis = e.isIntersecting; }), { rootMargin: '80px 0px' });
+      marquees.forEach((m) => mio.observe(m.el));
+    }
     let t0 = performance.now(), boost = 0;
     const tick = (t) => {
       const dt = Math.min(0.05, (t - t0) / 1000); t0 = t;
-      boost += (Math.min(6, Math.abs(vel) / 12) - boost) * 0.08; vel *= 0.9;
+      boost += ((canBoost ? Math.min(6, Math.abs(vel) / 12) : 0) - boost) * 0.08; vel *= 0.9;
       marquees.forEach((m) => {
+        if (!m.vis) return;
         m.k = (m.k ?? 1) + ((m.stop ? 0 : m.hold ? 0.18 : 1) - (m.k ?? 1)) * 0.06;
         m.x += m.dir * m.speed * (1 + (m.hold ? 0 : boost)) * dt * m.k;
         if (m.x <= -m.w) m.x += m.w; if (m.x > 0) m.x -= m.w;
@@ -140,7 +156,7 @@
 
   // toast
   const toastEl = $('[data-toast]'); let toastT;
-  const toast = (msg) => { toastEl.textContent = msg; toastEl.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => toastEl.classList.remove('show'), 2400); };
+  const toast = (msg) => { const host = document.querySelector('dialog[open]') || document.body; if (toastEl.parentNode !== host) host.append(toastEl); /* stay above an open sheet / bag */ toastEl.textContent = msg; toastEl.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => toastEl.classList.remove('show'), 2400); };
 
   /* --------------------------------------------------------------- data */
   const getJSON = (url, ms = 8000) => {
@@ -298,7 +314,7 @@
     thumbs.forEach((t) => t.addEventListener('click', () => goSafe(+t.dataset.i)));
     // swipe
     let sx = null; const gm = $('.gallery', sheet);
-    gm.addEventListener('touchstart', (e) => (sx = e.touches[0].clientX), { passive: true });
+    gm.addEventListener('touchstart', (e) => (sx = e.target.closest('.gallery__thumbs') ? null : e.touches[0].clientX), { passive: true });
     gm.addEventListener('touchend', (e) => { if (sx == null) return; const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 40) goSafe(idx + (dx < 0 ? 1 : -1)); sx = null; }, { passive: true });
     sheetKeys = (e) => { if (e.key === 'ArrowRight') goSafe(idx + 1); if (e.key === 'ArrowLeft') goSafe(idx - 1); };
     addEventListener('keydown', sheetKeys);

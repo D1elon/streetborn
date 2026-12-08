@@ -232,6 +232,7 @@
       if (!pulling) {
         if ((Math.abs(dx) > 8 && Math.abs(dx) > Math.abs(dy)) || dy < -6) { t0 = null; return; } // sideways = gallery, up = scroll
         if (dy <= 10) return;
+        if (!e.cancelable) { t0 = null; return; } // the browser already started its own scroll / bounce: leave it alone
         pulling = true; sheet.classList.add('is-pulling');
       }
       if (e.cancelable) e.preventDefault();
