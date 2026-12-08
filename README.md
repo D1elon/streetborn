@@ -10,6 +10,11 @@ build.py      python3 build.py  -> regenerates site/*.html from src/
 sync.py       python3 sync.py   -> refreshes site/data/cats.json + products.json
 ```
 
+## Hosting
+
+- **Cloudflare Worker**: `wrangler.jsonc` serves the `site/` folder as static assets.
+- **GitHub Pages**: `.github/workflows/pages.yml` publishes the same folder on every push to `main`.
+
 ## Preview locally
 
 ```bash
