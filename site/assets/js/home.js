@@ -5,16 +5,17 @@
   // --- cats rail
   const rail = $('#cat-rail');
   if (rail) {
-    const paint = (list) => {
+    const paint = (list, quiet) => {
       const shown = list.slice(0, 8);
       rail.innerHTML = shown.map(catCard).join('') +
         `<a class="rail__more" href="cats.html"><strong>see all ${list.length} cats</strong><span class="label">the whole lineup →</span></a>`;
       $$('[data-cat-count]').forEach((n) => (n.textContent = list.length));
+      if (quiet) $$('[data-reveal]', rail).forEach((c) => c.classList.add('in')); // live update: swap in place, no second entrance
       reveal(rail);
     };
     let ids = '';
     cats().then((l) => { ids = l.map((c) => c.id).join(); paint(l); }).catch(() => {});
-    liveCats().then((l) => { if (l && l.map((c) => c.id).join() !== ids) paint(l); });
+    liveCats().then((l) => { if (l && l.map((c) => c.id).join() !== ids) paint(l, !!ids); });
   }
 
   // --- merch rail

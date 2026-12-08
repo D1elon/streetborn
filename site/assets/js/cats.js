@@ -14,18 +14,19 @@
     dogs: (c) => c.attributes.includes('Good with Dogs'),
   };
 
-  const paint = () => {
+  const paint = (quiet) => {
     const q = search.value.trim().toLowerCase();
     const list = all.filter(tests[filter]).filter((c) => !q || [c.name, c.color, c.breed].join(' ').toLowerCase().includes(q));
     grid.innerHTML = list.length ? list.map(catCard).join('')
       : `<div class="empty"><strong>no cats match that.</strong><p>Loosen the filters — or check back soon, new friends arrive all the time.</p></div>`;
     count.textContent = `${list.length} of ${all.length} cats`;
+    if (quiet === true) $$('[data-reveal]', grid).forEach((el) => el.classList.add('in')); // live update: swap in place, no second entrance
     reveal(grid);
   };
-  const set = (list) => {
+  const set = (list, quiet) => {
     all = list;
     $$('[data-filter]').forEach((b) => { const n = all.filter(tests[b.dataset.filter]).length; b.hidden = b.dataset.filter !== 'all' && !n; });
-    paint();
+    paint(quiet === true);
   };
 
   $$('[data-filter]').forEach((b) => b.addEventListener('click', () => {
@@ -61,7 +62,7 @@
   let ids = '';
   cats().then((l) => { ids = l.map((c) => c.id).join(); set(l); }).catch(() => {});
   liveCats().then((l) => {
-    if (l && l.map((c) => c.id).join() !== ids) set(l);
+    if (l && l.map((c) => c.id).join() !== ids) set(l, !!ids);
     else if (!l && !all.length) grid.innerHTML = `<div class="empty"><strong>the cats are hiding.</strong><p>We couldn’t load the list. <a class="link" href="https://new.shelterluv.com/embed/100004170" target="_blank" rel="noopener">See adoptable cats on Shelterluv ↗</a></p></div>`;
   });
 })();

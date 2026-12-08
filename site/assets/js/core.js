@@ -87,8 +87,9 @@
   });
   reveal();
 
-  // split headline into rising words
+  // split headline into rising words (build.py already does this for page headlines, so this is only a fallback)
   $$('.rise').forEach((el) => {
+    if ($('.w', el)) return;
     let i = 0;
     const walk = (node) => {
       [...node.childNodes].forEach((n) => {

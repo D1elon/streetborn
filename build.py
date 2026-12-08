@@ -30,6 +30,22 @@ def parse(text):
     return meta, (m.group(2) if m else text)
 
 
+def split_rise(html):
+    """Headlines with class="rise" come up word by word. The words are wrapped here, at build time,
+    so the page arrives ready to animate. (Wrapping them in the browser meant a phone first showed
+    the plain headline, then hid it and played it in: the page looked like it loaded twice.)"""
+    def words(m):
+        i, out = 0, []
+        for part in re.split(r"(<[^>]+>|\s+)", m.group(2)):
+            if not part or part.startswith("<") or part.isspace():
+                out.append(part)
+            else:
+                out.append(f'<span class="w"><span style="--i:{i}">{part}</span></span>')
+                i += 1
+        return m.group(1) + "".join(out) + m.group(3)
+    return re.sub(r'(<h1 class="rise">)(.*?)(</h1>)', words, html, flags=re.S)
+
+
 def main():
     layout = (SRC / "layout.html").read_text()
     for page in sorted((SRC / "pages").glob("*.html")):
@@ -50,7 +66,7 @@ def main():
                 .replace("{{v}}", VERSION))
         # mark the current nav link
         html = html.replace(f'data-nav="{slug}"', f'data-nav="{slug}" aria-current="page"')
-        (OUT / f"{slug}.html").write_text(html)
+        (OUT / f"{slug}.html").write_text(split_rise(html))
         print("built", f"{slug}.html")
 
 
