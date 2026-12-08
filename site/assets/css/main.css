@@ -671,7 +671,6 @@ html{-webkit-tap-highlight-color:transparent}
   .toolbar .chip{flex:none;padding:.65rem 1rem}
   .toolbar .chip--lucky{order:-1}              /* keep "surprise me" on screen */
   .toolbar .search{flex-basis:100%;max-width:none}
-  @view-transition{navigation:none}
 }
 
 /* ---------- loading ---------- */
@@ -689,8 +688,11 @@ html{-webkit-tap-highlight-color:transparent}
   }
 }
 
-/* ---------- page transitions ---------- */
-@view-transition{navigation:auto}
+/* ---------- page transitions ----------
+   Mouse + wide screens only. On phones the cross-fade between pages played on top of each page's own
+   intro, so every page looked like it loaded twice. (An @view-transition rule is not overridden by an
+   earlier one inside a media query: the last one in the file wins, so the condition has to live here.) */
+@media (min-width:860px) and (hover:hover) and (pointer:fine){@view-transition{navigation:auto}}
 ::view-transition-old(root){animation:.25s var(--ease) both vt-out}
 ::view-transition-new(root){animation:.45s var(--ease) both vt-in}
 @keyframes vt-out{to{opacity:0;transform:translateY(-12px)}}
