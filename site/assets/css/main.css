@@ -478,7 +478,7 @@ dialog::backdrop{background:rgba(20,10,2,.72);backdrop-filter:blur(4px);-webkit-
 .sheet__info .label{padding-right:3rem;display:block;margin-bottom:.5rem}
 .sheet__close{position:absolute;top:.7rem;right:.7rem;z-index:5;background:var(--ink)}
 .gallery{position:relative;background:var(--ink);min-height:0;display:flex;flex-direction:column}
-.gallery__main{position:relative;flex:1;min-height:0;aspect-ratio:1}
+.gallery__main{position:relative;flex:1;min-height:0;aspect-ratio:1;background:center/cover no-repeat}
 @media (min-width:820px){.gallery__main{aspect-ratio:auto}}
 .gallery__main img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:fade .4s}
 .gallery--contain .gallery__main{background:var(--paper)}

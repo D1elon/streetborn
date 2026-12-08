@@ -32,6 +32,10 @@ Then open http://localhost:4173
 
 Run `python3 sync.py` before deploying (or nightly on the host) to keep bios, fees and merch stock current.
 
+`sync.py` also saves small WebP copies of the cat photos into `site/assets/cats/` (it needs Pillow:
+`pip install pillow`). Cards and the gallery strip use those; the big gallery photo is still the
+original from Shelterluv. A cat or photo added since the last sync shows the original until you sync again.
+
 ## The fun layer
 
 All of it lives in `site/assets/js/fx.js` and is optional: the site works without it, and it respects

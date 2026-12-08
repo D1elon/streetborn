@@ -174,12 +174,14 @@
     return feed.animals.map((a) => {
       const old = byId.get(a.uniqueId);
       const photos = [...(a.photos || [])].sort((x, y) => (y.isCover - x.isCover) || (x.order_column - y.order_column)).map((p) => p.url);
+      // small local copies made by sync.py, matched by photo URL (a photo added since the last sync just uses the original)
+      const small = (list) => photos.map((u) => { const i = old ? old.photos.indexOf(u) : -1; return (i >= 0 && list?.[i]) || ''; });
       return {
         id: a.uniqueId, name: (a.name || '').trim(), sex: a.sex || 'Unknown',
         birthday: a.birthday ? +a.birthday : null, intake: a.intake_date ? +a.intake_date : null,
         ageGroup: a.age_group?.name || '', breed: a.breed || '',
         color: [a.primary_color, a.secondary_color].filter(Boolean).join(' & '),
-        attributes: a.attributes || [], photos,
+        attributes: a.attributes || [], photos, cards: small(old?.cards).slice(0, 2), thumbs: small(old?.thumbs),
         bio: old?.bio || [], fee: old?.fee || '',
         applyUrl: `${CONFIG.shelterluv}/matchme/adopt/${a.uniqueId}`,
         profileUrl: old ? '' : a.public_url,
@@ -256,8 +258,8 @@
     const tag = age.kitten ? 'kitten' : (c.intake && Date.now() / 1000 - c.intake < 21 * 86400 ? 'new' : '');
     return `<a class="cat" href="cats.html#cat/${esc(c.id)}" data-cat="${esc(c.id)}" data-cursor="meet ${esc(c.name)}" data-reveal style="--i:${i % 6};--tilt:${i % 2 ? 1 : -1}deg">
       <div class="cat__photo">${tag ? `<span class="cat__tag">${tag}</span>` : ''}
-        ${c.photos[0] ? `<img src="${esc(c.photos[0])}" alt="${esc(c.name)}" loading="lazy" decoding="async">` : ''}
-        ${canHover && c.photos[1] ? `<img src="${esc(c.photos[1])}" alt="" loading="lazy" decoding="async">` : ''}
+        ${c.photos[0] ? `<img src="${esc(c.cards?.[0] || c.photos[0])}" alt="${esc(c.name)}" loading="lazy" decoding="async">` : ''}
+        ${canHover && c.photos[1] ? `<img src="${esc(c.cards?.[1] || c.photos[1])}" alt="" loading="lazy" decoding="async">` : ''}
       </div>
       <div class="cat__name">${esc(c.name)}</div>
       <div class="cat__meta">${esc([c.sex !== 'Unknown' ? c.sex : '', age.text, c.color].filter(Boolean).join(' · '))}</div>
@@ -290,20 +292,21 @@
     sheetBody.innerHTML = '';
   });
 
-  const galleryHTML = (photos, alt, contain) => `
+  const galleryHTML = (photos, alt, contain, thumbs = []) => `
     <div class="gallery ${contain ? 'gallery--contain' : ''}">
-      <div class="gallery__main"><img src="${esc(photos[0] || '')}" alt="${esc(alt)}">
+      <div class="gallery__main"${thumbs[0] ? ` style="background-image:url('${esc(thumbs[0])}')"` : ''}><img src="${esc(photos[0] || '')}" alt="${esc(alt)}">
         ${photos.length > 1 ? `<button class="gallery__nav gallery__nav--prev" type="button" aria-label="Previous photo">${icon('arrow')}</button><button class="gallery__nav gallery__nav--next" type="button" aria-label="Next photo">${icon('arrow')}</button><span class="gallery__count">1 / ${photos.length}</span>` : ''}
       </div>
-      ${photos.length > 1 ? `<div class="gallery__thumbs">${photos.map((p, i) => `<button type="button" data-i="${i}" aria-label="Photo ${i + 1}" ${i ? '' : 'aria-current="true"'}><img src="${esc(contain ? shopImg(p, 120) : p)}" alt="" loading="lazy"></button>`).join('')}</div>` : ''}
+      ${photos.length > 1 ? `<div class="gallery__thumbs">${photos.map((p, i) => `<button type="button" data-i="${i}" aria-label="Photo ${i + 1}" ${i ? '' : 'aria-current="true"'}><img src="${esc(thumbs[i] || (contain ? shopImg(p, 120) : p))}" alt="" loading="lazy"></button>`).join('')}</div>` : ''}
     </div>`;
 
-  const wireGallery = (photos) => {
+  const wireGallery = (photos, small = []) => {
     let idx = 0;
     const count = $('.gallery__count', sheet), thumbs = $$('.gallery__thumbs button', sheet);
     const goSafe = (i) => {
       idx = (i + photos.length) % photos.length;
       const old = $('.gallery__main img', sheet), img = old.cloneNode();
+      old.parentNode.style.backgroundImage = small[idx] ? `url('${small[idx]}')` : '';
       img.src = photos[idx]; old.replaceWith(img); // swap node so the fade-in replays
       if (count) count.textContent = `${idx + 1} / ${photos.length}`;
       thumbs.forEach((t, j) => {
@@ -339,7 +342,7 @@
       : `<p>${esc(c.name)} is still working on a bio (busy schedule: naps, snacks, zoomies).${c.profileUrl ? ` <a href="${esc(c.profileUrl)}" target="_blank" rel="noopener">See the full profile ↗</a>` : ' Reach out and we’ll tell you everything.'}</p>`;
     sheetBody.innerHTML = `
       <button class="icon-btn sheet__close" type="button" data-close aria-label="Close">${icon('x', 22)}</button>
-      ${galleryHTML(c.photos, c.name)}
+      ${galleryHTML(c.photos, c.name, false, c.thumbs || [])}
       <div class="sheet__info">
         <div><span class="label">${esc(c.id)} · available now</span><h2>${esc(c.name)}</h2></div>
         <dl class="facts">
@@ -361,7 +364,7 @@
       </div>`;
     $('[data-share]', sheet).addEventListener('click', () => share(`Meet ${c.name} — Streetborn Cat Rescue`, `cats.html#cat/${c.id}`));
     if (!sheet.open) sheet.showModal();
-    wireGallery(c.photos);
+    wireGallery(c.photos, c.thumbs || []);
     history.replaceState(null, '', `#cat/${c.id}`);
   };
 
