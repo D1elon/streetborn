@@ -38,7 +38,7 @@ All of it lives in `site/assets/js/fx.js` and is optional: the site works withou
 "reduce motion".
 
 - Home hero: Aegon is a cutout (`assets/img/aegon.webp`, original kept in `tools/originals/`) over a
-  spinning sunburst. Click him to boop. The three stickers can be dragged around.
+  spinning sunburst. Click him to boop.
 - Cards lean toward the mouse and a small label follows the cursor ("meet Sisu", "quick view").
 - Cats page: "Surprise me" picks a random cat. Press `/` to jump to the search box.
 - Phones get a bottom tab bar (Cats / Shop / Donate / Foster / Bag), and cat + merch pop-ups become
