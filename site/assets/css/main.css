@@ -208,8 +208,14 @@ h3{font:700 1.5rem/1.15 var(--gothic);letter-spacing:.01em}
 .hero{background:var(--wine);position:relative;overflow:hidden}
 .hero__grid{display:grid;align-items:end;gap:1rem;min-height:min(88vh,840px);padding-top:clamp(1.6rem,3.5vw,3rem)}
 .hero__copy{padding-bottom:clamp(4.5rem,7vw,6.5rem);position:relative;z-index:2}
-.hero h1{font-size:clamp(2.7rem,min(6.3vw,9.2vh),5.6rem);max-width:9.2em}
+/* the name is the headline; the tagline is a second, quieter voice (smaller, pink) so the two don't read as one sentence */
+.hero h1{font-size:clamp(1.9rem,min(3.9vw,5.6vh),3.3rem);max-width:none}
+.hero__name{display:block;font-size:clamp(3.3rem,min(9.4vw,13.5vh),8.4rem);line-height:1.1}
+.hero__tag{display:block;margin-top:.15em;color:var(--pink);max-width:14em}
 .hero h1 .dot{color:var(--pink)}
+.hero__tag .dot{color:var(--paper)}
+.hero__tag .scribble::after{background:var(--paper)}
+@media (max-width:859px){.hero h1{font-size:clamp(1.75rem,8.2vw,2.6rem)}.hero__name{font-size:min(15vw,5rem)}}
 .hero .lede{margin:1.6rem 0 2rem}
 /* hero copy comes in on load (never waits for a scroll) */
 .hero__copy>.live,.hero__copy>.lede,.hero__copy>.btn-row{animation:fade-up .8s var(--ease) backwards}
@@ -257,7 +263,7 @@ h3{font:700 1.5rem/1.15 var(--gothic);letter-spacing:.01em}
 .stk--badge .paw{position:absolute;inset:31%;fill:currentColor}
 @keyframes spin{to{transform:rotate(360deg)}}
 @media (min-width:860px){.hero__grid{grid-template-columns:1.25fr .75fr}.hero__copy{align-self:center}}
-@media (min-width:860px) and (max-height:740px){.hero__grid{padding-top:1.3rem}.hero h1{font-size:clamp(2.5rem,min(6.3vw,8.2vh),5.6rem)}.hero .lede{margin:1rem 0 1.4rem;font-size:1.1rem}.live{margin-bottom:.6rem}.hero__copy{padding-bottom:4.6rem}}
+@media (min-width:860px) and (max-height:740px){.hero__grid{padding-top:1.3rem}.hero__name{font-size:clamp(3rem,min(9.4vw,12vh),8.4rem)}.hero .lede{margin:1rem 0 1.4rem;font-size:1.1rem}.live{margin-bottom:.6rem}.hero__copy{padding-bottom:4.6rem}}
 @media (max-width:560px){.hero .lede{font-size:1.02rem;margin:1.1rem 0 1.4rem}.hero .btn-row{flex-wrap:nowrap;gap:.5rem}.hero .btn-row .btn{flex:1 1 auto;padding-inline:.7rem;white-space:nowrap}.hero .btn-row .btn svg{display:none}}
 @media (max-width:859px){.hero__stage{width:min(76%,350px);margin-top:.6rem;margin-bottom:-2.4rem}.hero__copy{padding-bottom:0}.hero__note{right:-14%;font-size:.9rem}.hero__note svg{width:58px}}
 
