@@ -1,0 +1,39 @@
+{
+  "_readme": "Add events here. date is YYYY-MM-DD. Past events move to the 'previously' list automatically.",
+  "events": [
+    {
+      "date": "2026-11-21",
+      "with": "Good For Her x Streetborn",
+      "title": "Movie Showing: Josie & the Pussycats",
+      "time": "1–4 p.m.",
+      "where": "Studio Two Three",
+      "body": [
+        "Come watch an iconic movie and go home with an iconic cat.",
+        "Join us & Good For Her to watch Josie & The Pussycats, accompanied by adoptable cats, merch, vintage cat tees, DIY cat toys, and more.",
+        "$5 ticket entry with all proceeds going to Streetborn."
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "with": "Trying to Adult RVA x Streetborn",
+      "title": "New Friend Social",
+      "time": "5–7 p.m.",
+      "where": "Mainline Brewery",
+      "body": [
+        "Streetborn is teaming up with Trying to Adult RVA at one of their New Friend Socials to introduce you to many potential new friends (cats!). We will have adoptable cats and merch.",
+        "Can’t adopt? Come socialize and make new friends of the human variety. Stop by and chat to learn more about volunteering or fostering!"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "with": "",
+      "title": "Pilates and Purrs: Move Mat",
+      "time": "9:45 a.m.",
+      "where": "Niche Pilates",
+      "body": [
+        "Come move your body in this Mat Pilates class at Niche Pilates with adoptable cats & kittens!"
+      ],
+      "link": { "label": "Book through Niche", "url": "https://nichepilatesstudio.com/" }
+    }
+  ]
+}

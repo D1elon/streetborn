@@ -1,0 +1,40 @@
+---
+title: Contact
+desc: Get in touch with Streetborn Cat Rescue about adoption, fostering, events, cat intake or merch.
+scripts: contact
+---
+<section class="page-hero">
+  <svg class="page-hero__paw" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-paw"/></svg>
+  <div class="wrap">
+    <span class="label">Say hi</span>
+    <h1 class="rise">want to chat?</h1>
+    <p class="lede" data-reveal>Please give us a few days to get back to you. We are a small, volunteer-run team, and we’re usually busy with a cat-related situation.</p>
+  </div>
+</section>
+<section class="section" style="padding-top:0">
+  <div class="wrap split" style="align-items:start">
+    <form class="form card" id="contact-form" data-reveal="left" novalidate>
+      <div class="field"><label for="f-name">Name *</label><input id="f-name" name="name" autocomplete="name" required></div>
+      <div class="field"><label for="f-email">Email address *</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+      <div class="field"><label for="f-subject">What are you contacting us about today? *</label>
+        <select id="f-subject" name="subject" required><option value="">Pick one…</option><option>Adoption</option><option>Fostering</option><option>Event</option><option>Cat Intake</option><option>Merch</option><option>Other</option></select></div>
+      <div class="field"><label for="f-msg">Message</label><textarea id="f-msg" name="message" maxlength="1000"></textarea></div>
+      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+      <button class="btn" type="submit">Send it <svg width="18" height="18"><use href="#i-arrow"/></svg></button>
+      <p class="form__note" data-form-note hidden role="status"></p>
+    </form>
+    <div class="stack-lg" data-reveal="right">
+      <div class="stack"><span class="label">Faster answers</span>
+        <ul class="deflist">
+          <li><strong>Want to adopt?</strong> Each cat’s profile has its own application. <a class="link" href="cats.html">Meet the cats →</a></li>
+          <li><strong>Want to foster?</strong> <a class="link" href="foster.html">Foster 101 + application →</a></li>
+          <li><strong>Want to volunteer?</strong> <a class="link" href="volunteer.html">Shifts + application →</a></li>
+          <li><strong>Need a low-cost spay/neuter?</strong> <a class="link" href="spay-neuter.html">RVA clinic list →</a></li>
+        </ul>
+      </div>
+      <div class="stack"><span class="label">Find us</span>
+        <div class="btn-row"><a class="btn btn--ghost" href="https://www.instagram.com/streetbornrva" target="_blank" rel="noopener">Instagram</a><a class="btn btn--ghost" href="https://www.facebook.com/profile.php?id=61594183190074" target="_blank" rel="noopener">Facebook</a></div>
+      </div>
+    </div>
+  </div>
+</section>

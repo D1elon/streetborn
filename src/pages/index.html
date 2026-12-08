@@ -1,0 +1,131 @@
+---
+title: Streetborn
+desc: Radical cat welfare built by community. Streetborn is a foster-based 501(c)(3) cat rescue in Richmond, Virginia. Meet the adoptable cats, foster, donate, or grab some merch.
+scripts: home
+---
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div class="hero__copy">
+      <a class="live" href="cats.html"><span class="live__dot" aria-hidden="true"></span><span><b data-cat-count>Local</b> cats need a home right now</span><svg width="14" height="14" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <h1 class="rise">streetborn<span class="dot">.</span><br>radical cat welfare built by <span class="scribble">community</span><span class="dot">.</span></h1>
+      <p class="lede">Streetborn is a newly established 501(c)3 cat rescue based in Richmond, Virginia. We believe in the power of community, neighbors, and friends coming together to save local cats.</p>
+      <div class="btn-row">
+        <a class="btn" href="cats.html">Meet the cats <svg width="18" height="18"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--ghost" href="shop.html">Shop the merch</a>
+      </div>
+    </div>
+    <div class="hero__stage">
+      <div class="hero__sun" aria-hidden="true"></div>
+      <div class="hero__cat" role="button" tabindex="0" aria-label="Boop Aegon the cat" data-cursor="boop">
+        <img src="assets/img/aegon.webp" alt="Aegon, a black kitten with his tongue out" width="630" height="966" fetchpriority="high">
+        <span class="hero__bubble" aria-live="polite"></span>
+      </div>
+      <span class="hero__note" aria-hidden="true">
+        <svg viewBox="0 0 80 50"><path d="M74 40C60 14 34 8 10 22M10 22l14-10M10 22l15 6"/></svg>
+        Aegon!<br>(boop him!)
+      </span>
+      <!-- stickers: pick them up and move them around -->
+      <div class="stk" aria-hidden="true" data-cursor="drag me" style="--rot:-9deg;--i:0;left:-10%;top:39%"><span class="stk__in stk--pill">adopt,<br>don’t shop</span></div>
+      <div class="stk" aria-hidden="true" data-cursor="drag me" style="--rot:11deg;--i:1;right:-6%;top:50%"><span class="stk__in stk--burst"><span>FIV+<br>fan club</span></span></div>
+      <div class="stk" aria-hidden="true" data-cursor="drag me" style="--rot:0deg;--i:2;left:-8%;bottom:17%"><span class="stk__in stk--badge">
+        <svg class="ring" viewBox="0 0 200 200"><defs><path id="circ" d="M100 100m-78 0a78 78 0 1 1 156 0a78 78 0 1 1-156 0"/></defs><text><textPath href="#circ">foster based ✦ volunteer run ✦ rva born ✦ 501(c)(3) ✦</textPath></text></svg>
+        <svg class="paw" viewBox="0 0 64 64"><use href="#i-paw"/></svg>
+      </span></div>
+    </div>
+  </div>
+</section>
+
+<!-- two strips of tape crossing over the bottom edge of the hero -->
+<div class="tapes">
+  <div class="marquee tape tape--back" data-speed="34" data-dir="right"><div class="marquee__track">
+    <a href="volunteer.html">100% volunteer run</a><a href="about.html">Richmond, VA</a><a href="foster.html">foster based</a><a href="about.html">registered 501(c)(3)</a><a href="fiv.html">FIV+ fan club</a><a href="spay-neuter.html">spay &amp; neuter your friends</a>
+  </div></div>
+  <div class="marquee tape tape--front" data-speed="64"><div class="marquee__track">
+    <a href="cats.html">adopt</a><a href="foster.html">foster</a><a href="donate.html">donate</a><a href="volunteer.html">volunteer</a><a href="shop.html">get a sick shirt, save a sick cat</a>
+  </div></div>
+</div>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section__head">
+      <div>
+        <span class="label">Fresh on the block</span>
+        <h2 data-reveal>meet the cats</h2>
+      </div>
+      <p data-reveal>Looking for a new roommate or just here to see some cute cats? <strong class="pink"><span data-cat-count>These</span> cats</strong> are currently available to adopt.</p>
+      <div class="rail-nav" data-rail-nav="cat-rail"><button type="button" aria-label="Previous cats"><svg width="20" height="20"><use href="#i-arrow"/></svg></button><button type="button" aria-label="More cats"><svg width="20" height="20"><use href="#i-arrow"/></svg></button></div>
+    </div>
+    <div class="rail" id="cat-rail" aria-live="polite">
+      <div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section manifesto">
+  <svg class="manifesto__paw" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-paw"/></svg>
+  <div class="wrap">
+    <span class="label">What we believe</span>
+    <p class="manifesto__text" data-words>To us, no single cat is more important or valuable than the next. Stray adults, bottle-baby kittens, and FIV+ felines are <em>all equally important, equally valued,</em> and entirely worthy of a safe place to land.</p>
+    <a class="btn btn--ghost" href="about.html" data-reveal>Read the mission <svg width="18" height="18"><use href="#i-arrow"/></svg></a>
+  </div>
+</section>
+
+<section class="section section--wine">
+  <div class="wrap">
+    <div class="section__head">
+      <div><span class="label">Three ways in</span><h2 data-reveal>pick your move</h2></div>
+    </div>
+    <div class="trio">
+      <a class="feature" href="cats.html" data-reveal style="--i:0;--tilt:-1.2deg">
+        <h3>meet the cats</h3>
+        <div class="feature__img"><img src="assets/img/home-cats.webp" alt="A tabby cat snuggled in a striped shirt" loading="lazy" width="1106" height="1110"></div>
+        <div class="feature__body"><p>Looking for a new roommate or just here to see some cute cats? Check out who’s currently available to adopt.</p><span class="btn btn--sm">Adoptable cats</span></div>
+      </a>
+      <a class="feature" href="donate.html" data-reveal style="--i:1;--tilt:1deg">
+        <h3>support the cause</h3>
+        <div class="feature__img"><img src="assets/img/home-support.webp" alt="A white cat sitting on a sidewalk" loading="lazy" width="1000" height="1000"></div>
+        <div class="feature__body"><p>We rely entirely on grassroots donations &amp; community support to provide the vetting, food, and care to save cats.</p><span class="btn btn--sm">Donate</span></div>
+      </a>
+      <a class="feature" href="foster.html" data-reveal style="--i:2;--tilt:-1deg">
+        <h3>join the fosters</h3>
+        <div class="feature__img"><img src="assets/img/home-foster.webp" alt="A black kitten mid-leap" loading="lazy" width="1200" height="1200"></div>
+        <div class="feature__body"><p>Have a burning desire to scoop litter, hand out forehead kisses, and clean up a lot of mysterious messes?</p><span class="btn btn--sm">Apply to foster</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section section--pink">
+  <div class="wrap">
+    <div class="section__head">
+      <div>
+        <span class="label">Streetborn merch</span>
+        <h2 data-reveal>get a sick shirt,<br>save a <span class="scribble">sick cat</span>.</h2>
+      </div>
+      <p data-reveal>100% of all proceeds help Streetborn cats get healthy &amp; find their forever homes.</p>
+      <div class="rail-nav" data-rail-nav="merch-rail"><button type="button" aria-label="Previous merch"><svg width="20" height="20"><use href="#i-arrow"/></svg></button><button type="button" aria-label="More merch"><svg width="20" height="20"><use href="#i-arrow"/></svg></button></div>
+    </div>
+    <div class="rail" id="merch-rail">
+      <div class="skel" style="aspect-ratio:1"></div><div class="skel" style="aspect-ratio:1"></div><div class="skel" style="aspect-ratio:1"></div><div class="skel" style="aspect-ratio:1"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section__head">
+      <div><span class="label">The breakdown</span><h2 data-reveal>what your support<br>helps cover</h2></div>
+      <a class="btn" href="donate.html" data-reveal>Donate <svg width="18" height="18"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="tiers">
+      <a class="tier" href="donate.html" data-reveal="pop" style="--i:0"><span class="label">Starter kit</span><strong>$15</strong><p>Covers flea/tick preventative, microchip &amp; maybe a churu</p></a>
+      <a class="tier" href="donate.html" data-reveal="pop" style="--i:1"><span class="label">Care package</span><strong>$35</strong><p>Supplies an adult foster cat with one month of food &amp; litter</p></a>
+      <a class="tier" href="donate.html" data-reveal="pop" style="--i:2"><span class="label">Medical clearance</span><strong>$75</strong><p>Funds core vaccinations, FIV/FELV testing &amp; a vet visit</p></a>
+      <a class="tier" href="donate.html" data-reveal="pop" style="--i:3"><span class="label">Surgery sponsor</span><strong>$150</strong><p>Fully cover spaying/neutering &amp; post-surgical care</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="section section--pink" hidden>
+  <div class="narrow" data-next-event data-reveal style="text-align:center"></div>
+</section>

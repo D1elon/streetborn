@@ -1,0 +1,89 @@
+---
+title: Adoptable Cats
+desc: Meet the cats currently available for adoption from Streetborn Cat Rescue in Richmond, VA. All spayed/neutered, microchipped, vaccinated and living in foster homes.
+scripts: cats
+---
+<section class="page-hero">
+  <svg class="page-hero__paw" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-paw"/></svg>
+  <div class="wrap">
+    <span class="label">We know what you’re here for…</span>
+    <h1 class="rise">meet the cats</h1>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="toolbar">
+      <div class="chips" role="group" aria-label="Filter cats">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="chip" type="button" data-filter="kitten" aria-pressed="false">Kittens</button>
+        <button class="chip" type="button" data-filter="adult" aria-pressed="false">Adults</button>
+        <button class="chip" type="button" data-filter="female" aria-pressed="false">Girls</button>
+        <button class="chip" type="button" data-filter="male" aria-pressed="false">Boys</button>
+        <button class="chip" type="button" data-filter="cats" aria-pressed="false">Good with cats</button>
+        <button class="chip" type="button" data-filter="dogs" aria-pressed="false">Good with dogs</button>
+        <button class="chip chip--lucky" type="button" data-lucky><svg width="15" height="15" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-paw"/></svg>Surprise me</button>
+      </div>
+      <input class="search" id="cat-search" type="search" placeholder="Search by name…" aria-label="Search cats by name">
+    </div>
+    <p class="count" data-count aria-live="polite" style="margin-bottom:1rem">&nbsp;</p>
+    <div class="grid" id="cat-grid">
+      <div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--wine" id="adopting">
+  <div class="wrap split">
+    <div class="stack-lg">
+      <div class="stack">
+        <span class="label">The fine print (it’s good news)</span>
+        <h2 data-reveal>every cat comes fully loaded</h2>
+        <p class="lede" data-reveal>All of our adoptable cats are spayed/neutered, microchipped, treated for parasites, treated monthly with revolution+, tested for FIV/FeLV, and given age-appropriate vaccinations. Our adoption fees help to partially cover vetting &amp; care costs for the rescue.</p>
+      </div>
+      <dl class="prices" data-reveal>
+        <div><dt>Kitten</dt><dd>$175</dd></div>
+        <div><dt>Adult cat</dt><dd>$145</dd></div>
+        <div><dt>Two kittens</dt><dd>$300</dd></div>
+        <div><dt>Two adult cats</dt><dd>$250</dd></div>
+      </dl>
+    </div>
+    <div data-reveal="right">
+      <details class="acc" open>
+        <summary>Adoption process</summary>
+        <div class="acc__body"><ol class="steps">
+          <li><strong>Browse the kitties:</strong> Scroll up to meet our current adoptable cats. Click on any profile to read their story and learn if they have any specific adoption requirements.</li>
+          <li><strong>Submit an application:</strong> Found a potential match? Click the application link inside their profile to submit a screening form to Streetborn.</li>
+          <li><strong>The chat:</strong> We’ll reach out to have a conversation and answer any questions you may have about your potential new family member.</li>
+          <li><strong>The meet &amp; greet:</strong> Once approved, we will coordinate a casual meet-and-greet at the cat’s current foster home so you can get to know them and make a decision. All of our cats are located in foster homes in the Richmond, Virginia area.</li>
+          <li><strong>Adopt:</strong> YAY! Pay the adoption fee and fill out the adoption contract. Please schedule a time to bring home your new family member and bring a carrier.</li>
+        </ol></div>
+      </details>
+      <details class="acc">
+        <summary>Adoption requirements</summary>
+        <div class="acc__body"><ul class="checklist">
+          <li><strong>Age limit:</strong> You must be 18 years or older and provide a valid government-issued photo ID.</li>
+          <li><strong>Existing pets:</strong> Any cats or dogs currently living in your home must be spayed or neutered and up-to-date on core, age-appropriate vaccinations (Rabies and FVRCP). Please <a class="link" href="contact.html">reach out</a> if you need information on where to get affordable vaccinations done in the Richmond area.</li>
+          <li><strong>Single kitten syndrome:</strong> Kittens under 1 year old are highly social and must be adopted in pairs or go to a home with an existing young, playful cat or kitten.</li>
+          <li><strong>Lifestyle restrictions:</strong> Adopters must commit to keeping cats indoors and agree to never declaw them (illegal in Virginia).</li>
+          <li><strong>The safety net:</strong> If you are ever in a position where you can no longer care for your pet, Streetborn must be contacted to aid with rehoming or to be returned to our rescue network. We consider our alumni to be Streetborn cats for life!</li>
+        </ul></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section section--pink">
+  <div class="wrap split">
+    <div class="stack">
+      <span class="label">Can’t adopt right now?</span>
+      <h2 data-reveal>still plenty of ways to be a cat person.</h2>
+    </div>
+    <div class="btn-row" data-reveal>
+      <a class="btn btn--ink" href="foster.html">Foster</a>
+      <a class="btn btn--ink" href="donate.html">Donate</a>
+      <a class="btn btn--ink" href="shop.html">Wear the merch</a>
+      <a class="btn btn--ink" href="volunteer.html">Volunteer</a>
+    </div>
+  </div>
+</section>

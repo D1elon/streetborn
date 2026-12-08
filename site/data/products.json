@@ -1,0 +1,2010 @@
+{
+ "synced": 1796673812,
+ "products": [
+  {
+   "id": 15513622446365,
+   "handle": "streetborn-fence-tee",
+   "title": "Streetborn Fence Tee",
+   "url": "https://shop.streetborn.org/products/streetborn-fence-tee",
+   "blurb": [
+    "This heavyweight oversized tee nails that laid-back streetwear look. Made from 100% cotton, it\u2019s soft, structured, and perfect for layering or wearing solo. With a vintage-washed vibe, it\u2019s made to stand out without trying too hard."
+   ],
+   "details": [
+    "100% ring-spun cotton",
+    "Fabric weight: 6.5 oz./yd.\u00b2 (220.4 g/m\u00b2)",
+    "Oversized fit",
+    "Trendy vintage look",
+    "Blank product sourced from Nicaragua"
+   ],
+   "options": [
+    {
+     "name": "Color",
+     "values": [
+      "Light Washed Denim",
+      "Washed Lavender",
+      "Pink",
+      "Vintage White",
+      "White"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "XS"
+     ]
+    }
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-washed-lavender-front-6aebde3eca64f.jpg?v=1793842766",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/8.png?v=1793915622",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-pink-front-6aebde3eca60f.jpg?v=1793842766",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-vintage-white-front-6aebde3eca5a9.jpg?v=1793842766",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-light-washed-denim-front-6aebde3eca185.jpg?v=1793842766",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-white-front-6aebde3eca689.jpg?v=1793842766"
+   ],
+   "variants": [
+    {
+     "id": 67978067575069,
+     "options": [
+      "Light Washed Denim",
+      "S"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-light-washed-denim-front-6aebde3eca185.jpg?v=1793842766"
+    },
+    {
+     "id": 67978067607837,
+     "options": [
+      "Light Washed Denim",
+      "M"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-light-washed-denim-front-6aebde3eca185.jpg?v=1793842766"
+    },
+    {
+     "id": 67978067640605,
+     "options": [
+      "Light Washed Denim",
+      "L"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-light-washed-denim-front-6aebde3eca185.jpg?v=1793842766"
+    },
+    {
+     "id": 67978067673373,
+     "options": [
+      "Light Washed Denim",
+      "XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-light-washed-denim-front-6aebde3eca185.jpg?v=1793842766"
+    },
+    {
+     "id": 67978067706141,
+     "options": [
+      "Light Washed Denim",
+      "2XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-light-washed-denim-front-6aebde3eca185.jpg?v=1793842766"
+    },
+    {
+     "id": 67978067738909,
+     "options": [
+      "Light Washed Denim",
+      "3XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-light-washed-denim-front-6aebde3eca185.jpg?v=1793842766"
+    },
+    {
+     "id": 67978067771677,
+     "options": [
+      "Washed Lavender",
+      "XS"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-washed-lavender-front-6aebde3eca64f.jpg?v=1793842766"
+    },
+    {
+     "id": 67978067804445,
+     "options": [
+      "Washed Lavender",
+      "S"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-washed-lavender-front-6aebde3eca64f.jpg?v=1793842766"
+    },
+    {
+     "id": 67978067837213,
+     "options": [
+      "Washed Lavender",
+      "M"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-washed-lavender-front-6aebde3eca64f.jpg?v=1793842766"
+    },
+    {
+     "id": 67978067869981,
+     "options": [
+      "Washed Lavender",
+      "L"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-washed-lavender-front-6aebde3eca64f.jpg?v=1793842766"
+    },
+    {
+     "id": 67978067902749,
+     "options": [
+      "Washed Lavender",
+      "XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-washed-lavender-front-6aebde3eca64f.jpg?v=1793842766"
+    },
+    {
+     "id": 67978067935517,
+     "options": [
+      "Washed Lavender",
+      "2XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-washed-lavender-front-6aebde3eca64f.jpg?v=1793842766"
+    },
+    {
+     "id": 67978067968285,
+     "options": [
+      "Washed Lavender",
+      "3XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-washed-lavender-front-6aebde3eca64f.jpg?v=1793842766"
+    },
+    {
+     "id": 67978068001053,
+     "options": [
+      "Pink",
+      "XS"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-pink-front-6aebde3eca60f.jpg?v=1793842766"
+    },
+    {
+     "id": 67978068033821,
+     "options": [
+      "Pink",
+      "S"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-pink-front-6aebde3eca60f.jpg?v=1793842766"
+    },
+    {
+     "id": 67978068066589,
+     "options": [
+      "Pink",
+      "M"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-pink-front-6aebde3eca60f.jpg?v=1793842766"
+    },
+    {
+     "id": 67978068099357,
+     "options": [
+      "Pink",
+      "L"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-pink-front-6aebde3eca60f.jpg?v=1793842766"
+    },
+    {
+     "id": 67978068132125,
+     "options": [
+      "Pink",
+      "XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-pink-front-6aebde3eca60f.jpg?v=1793842766"
+    },
+    {
+     "id": 67978068164893,
+     "options": [
+      "Pink",
+      "2XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-pink-front-6aebde3eca60f.jpg?v=1793842766"
+    },
+    {
+     "id": 67978068197661,
+     "options": [
+      "Pink",
+      "3XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-pink-front-6aebde3eca60f.jpg?v=1793842766"
+    },
+    {
+     "id": 67978068230429,
+     "options": [
+      "Vintage White",
+      "S"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-vintage-white-front-6aebde3eca5a9.jpg?v=1793842766"
+    },
+    {
+     "id": 67978068263197,
+     "options": [
+      "Vintage White",
+      "M"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-vintage-white-front-6aebde3eca5a9.jpg?v=1793842766"
+    },
+    {
+     "id": 67978068295965,
+     "options": [
+      "Vintage White",
+      "L"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-vintage-white-front-6aebde3eca5a9.jpg?v=1793842766"
+    },
+    {
+     "id": 67978068328733,
+     "options": [
+      "Vintage White",
+      "XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-vintage-white-front-6aebde3eca5a9.jpg?v=1793842766"
+    },
+    {
+     "id": 67978068361501,
+     "options": [
+      "Vintage White",
+      "2XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-vintage-white-front-6aebde3eca5a9.jpg?v=1793842766"
+    },
+    {
+     "id": 67978068394269,
+     "options": [
+      "Vintage White",
+      "3XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-vintage-white-front-6aebde3eca5a9.jpg?v=1793842766"
+    },
+    {
+     "id": 67978068427037,
+     "options": [
+      "White",
+      "XS"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-white-front-6aebde3eca689.jpg?v=1793842766"
+    },
+    {
+     "id": 67978068459805,
+     "options": [
+      "White",
+      "S"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-white-front-6aebde3eca689.jpg?v=1793842766"
+    },
+    {
+     "id": 67978068492573,
+     "options": [
+      "White",
+      "M"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-white-front-6aebde3eca689.jpg?v=1793842766"
+    },
+    {
+     "id": 67978068525341,
+     "options": [
+      "White",
+      "L"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-white-front-6aebde3eca689.jpg?v=1793842766"
+    },
+    {
+     "id": 67978068558109,
+     "options": [
+      "White",
+      "XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-white-front-6aebde3eca689.jpg?v=1793842766"
+    },
+    {
+     "id": 67978068590877,
+     "options": [
+      "White",
+      "2XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-white-front-6aebde3eca689.jpg?v=1793842766"
+    },
+    {
+     "id": 67978068623645,
+     "options": [
+      "White",
+      "3XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-garment-dye-tee-white-front-6aebde3eca689.jpg?v=1793842766"
+    }
+   ]
+  },
+  {
+   "id": 15513560547613,
+   "handle": "boxy-streetborn-front-back-big-paw-tee-black",
+   "title": "Boxy Streetborn Front/Back Big Paw Tee - Black",
+   "url": "https://shop.streetborn.org/products/boxy-streetborn-front-back-big-paw-tee-black",
+   "blurb": [
+    "Bring a modern streetwear feel to your everyday rotation with this boxy t-shirt. The wide body, dropped shoulders, and roomy sleeves create a relaxed silhouette that works effortlessly with casual and urban looks.",
+    "\u00b7 100% cotton",
+    "\u00b7 Fabric weight: 5.3 oz./yd.\u00b2 (180 g/m\u00b2)",
+    "\u00b7 Square, relaxed silhouette with a wide cut",
+    "\u00b7 Dropped shoulders and wide sleeves",
+    "\u00b7 Ribbed crew neck",
+    "\u00b7 Double-needle topstitched hems",
+    "\u00b7 Blank product sourced from Mexico"
+   ],
+   "details": [],
+   "options": [
+    {
+     "name": "Size",
+     "values": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+     ]
+    }
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/boxy-fit-tee-black-front-6aecfe2ca90d6.jpg?v=1793916469",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/boxy-fit-tee-black-back-6aecfe2ca8c40.jpg?v=1793916469"
+   ],
+   "variants": [
+    {
+     "id": 67978000630045,
+     "options": [
+      "S"
+     ],
+     "price": 30.0,
+     "available": false,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/boxy-fit-tee-black-front-6aecfe2ca90d6.jpg?v=1793916469"
+    },
+    {
+     "id": 67978000662813,
+     "options": [
+      "M"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/boxy-fit-tee-black-front-6aecfe2ca90d6.jpg?v=1793916469"
+    },
+    {
+     "id": 67978000695581,
+     "options": [
+      "L"
+     ],
+     "price": 30.0,
+     "available": false,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/boxy-fit-tee-black-front-6aecfe2ca90d6.jpg?v=1793916469"
+    },
+    {
+     "id": 67978000728349,
+     "options": [
+      "XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/boxy-fit-tee-black-front-6aecfe2ca90d6.jpg?v=1793916469"
+    },
+    {
+     "id": 67978000761117,
+     "options": [
+      "2XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/boxy-fit-tee-black-front-6aecfe2ca90d6.jpg?v=1793916469"
+    }
+   ]
+  },
+  {
+   "id": 15513454870813,
+   "handle": "streetborn-feral-toddler-tee",
+   "title": "Streetborn Feral Toddler Tee",
+   "url": "https://shop.streetborn.org/products/streetborn-feral-toddler-tee",
+   "blurb": [
+    "Let your toddler do their thing while feeling super comfy and looking extra stylish in this short-sleeve jersey t-shirt from 100% cotton with a unique print. The tee is soft, durable, and bound to become the staple of your toddler's wardrobe."
+   ],
+   "details": [
+    "100% combed and ring-spun cotton",
+    "Fabric weight: 4.2 oz/yd\u00b2 (142 g/m\u00b2)",
+    "Relaxed fit for extra comfort",
+    "Side-seamed construction",
+    "Pre-shrunk fabric",
+    "Blank product sourced from the US or Honduras"
+   ],
+   "options": [
+    {
+     "name": "Size",
+     "values": [
+      "2T",
+      "3T",
+      "4T",
+      "5T"
+     ]
+    }
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/toddler-staple-tee-black-front-6aebdb153998d.jpg?v=1793841949",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/toddler-staple-tee-black-right-front-6aebdb15390c5.jpg?v=1793841949"
+   ],
+   "variants": [
+    {
+     "id": 67977888596253,
+     "options": [
+      "2T"
+     ],
+     "price": 16.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/toddler-staple-tee-black-front-6aebdb153998d.jpg?v=1793841949"
+    },
+    {
+     "id": 67977888629021,
+     "options": [
+      "3T"
+     ],
+     "price": 16.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/toddler-staple-tee-black-front-6aebdb153998d.jpg?v=1793841949"
+    },
+    {
+     "id": 67977888661789,
+     "options": [
+      "4T"
+     ],
+     "price": 16.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/toddler-staple-tee-black-front-6aebdb153998d.jpg?v=1793841949"
+    },
+    {
+     "id": 67977888694557,
+     "options": [
+      "5T"
+     ],
+     "price": 16.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/toddler-staple-tee-black-front-6aebdb153998d.jpg?v=1793841949"
+    }
+   ]
+  },
+  {
+   "id": 15513401458973,
+   "handle": "streetborn-feral-heavyweight-tee",
+   "title": "Streetborn Feral Heavyweight Tee",
+   "url": "https://shop.streetborn.org/products/streetborn-feral-heavyweight-tee",
+   "blurb": [
+    "Bring effortless streetwear style to your everyday wardrobe with this heavyweight tee. Its oversized fit and structured fabric create a timeless look that's easy to wear on its own or layered year-round. Built with durable construction and soft USA cotton, it's made to become a go-to favorite."
+   ],
+   "details": [
+    "100% USA cotton",
+    "Heather Grey is 90% USA cotton, 10% polyester",
+    "Charcoal Grey is 50% USA cotton, 50% polyester",
+    "Heavyweight fabric: 7.5 oz./yd.\u00b2 (245\u2013255 g/m\u00b2)",
+    "Oversized, relaxed fit with slight drop shoulders",
+    "Forward-thrusted shoulder seam for added comfort",
+    "Quarter-turned to help maintain a clean appearance",
+    "Reinforced double-needle stitching on the neck, sleeves, and bottom hem",
+    "Stretch-proof 1\u2033 collar",
+    "Blank product sourced from the USA"
+   ],
+   "options": [
+    {
+     "name": "Size",
+     "values": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL",
+      "7XL"
+     ]
+    }
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-black-front-6aebda0e50635.jpg?v=1793841692",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/6.png?v=1793915727",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-black-back-6aebda0e51f58.jpg?v=1793841692"
+   ],
+   "variants": [
+    {
+     "id": 67977830105373,
+     "options": [
+      "S"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-black-front-6aebda0e50635.jpg?v=1793841692"
+    },
+    {
+     "id": 67977830138141,
+     "options": [
+      "M"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-black-front-6aebda0e50635.jpg?v=1793841692"
+    },
+    {
+     "id": 67977830170909,
+     "options": [
+      "L"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-black-front-6aebda0e50635.jpg?v=1793841692"
+    },
+    {
+     "id": 67977830203677,
+     "options": [
+      "XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-black-front-6aebda0e50635.jpg?v=1793841692"
+    },
+    {
+     "id": 67977830236445,
+     "options": [
+      "2XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-black-front-6aebda0e50635.jpg?v=1793841692"
+    },
+    {
+     "id": 67977830269213,
+     "options": [
+      "3XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-black-front-6aebda0e50635.jpg?v=1793841692"
+    },
+    {
+     "id": 67977830301981,
+     "options": [
+      "4XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-black-front-6aebda0e50635.jpg?v=1793841692"
+    },
+    {
+     "id": 67977830334749,
+     "options": [
+      "5XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-black-front-6aebda0e50635.jpg?v=1793841692"
+    },
+    {
+     "id": 67977830367517,
+     "options": [
+      "7XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-black-front-6aebda0e50635.jpg?v=1793841692"
+    }
+   ]
+  },
+  {
+   "id": 15492547871005,
+   "handle": "streetborn-big-paw-heavyweight-long-sleeve-tee",
+   "title": "Streetborn Big Paw Heavyweight Long Sleeve Tee",
+   "url": "https://shop.streetborn.org/products/streetborn-big-paw-heavyweight-long-sleeve-tee",
+   "blurb": [
+    "This heavyweight long-sleeve tee delivers a worn-in look with a structured feel that holds up season after season. The garment-dyed finish gives each piece subtle variations in color, while the relaxed fit makes it easy to layer or wear on its own.",
+    "As a result of the dye process, each product is unique and shade differences are natural and expected."
+   ],
+   "details": [
+    "100% ring-spun cotton",
+    "Fabric weight: 6.5 oz./yd.\u00b2 (220 g/m\u00b2)",
+    "Relaxed fit",
+    "Semi-dropped shoulders",
+    "Side-seamed construction",
+    "Double-needle topstitched neck",
+    "Soft garment-dyed finish with natural shade variation"
+   ],
+   "options": [
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+     ]
+    }
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-garment-dye-heavyweight-long-sleeve-tee-washed-black-front-6ae7d52f2c503.jpg?v=1793578299",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-garment-dye-heavyweight-long-sleeve-tee-washed-black-back-6ae7d52f2dbef.jpg?v=1793578299"
+   ],
+   "variants": [
+    {
+     "id": 67937338720541,
+     "options": [
+      "XS"
+     ],
+     "price": 35.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-garment-dye-heavyweight-long-sleeve-tee-washed-black-front-6ae7d52f2c503.jpg?v=1793578299"
+    },
+    {
+     "id": 67937338753309,
+     "options": [
+      "S"
+     ],
+     "price": 35.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-garment-dye-heavyweight-long-sleeve-tee-washed-black-front-6ae7d52f2c503.jpg?v=1793578299"
+    },
+    {
+     "id": 67937338786077,
+     "options": [
+      "M"
+     ],
+     "price": 35.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-garment-dye-heavyweight-long-sleeve-tee-washed-black-front-6ae7d52f2c503.jpg?v=1793578299"
+    },
+    {
+     "id": 67937338818845,
+     "options": [
+      "L"
+     ],
+     "price": 35.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-garment-dye-heavyweight-long-sleeve-tee-washed-black-front-6ae7d52f2c503.jpg?v=1793578299"
+    },
+    {
+     "id": 67937338851613,
+     "options": [
+      "XL"
+     ],
+     "price": 35.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-garment-dye-heavyweight-long-sleeve-tee-washed-black-front-6ae7d52f2c503.jpg?v=1793578299"
+    },
+    {
+     "id": 67937338884381,
+     "options": [
+      "2XL"
+     ],
+     "price": 35.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-garment-dye-heavyweight-long-sleeve-tee-washed-black-front-6ae7d52f2c503.jpg?v=1793578299"
+    },
+    {
+     "id": 67937338917149,
+     "options": [
+      "3XL"
+     ],
+     "price": 35.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-garment-dye-heavyweight-long-sleeve-tee-washed-black-front-6ae7d52f2c503.jpg?v=1793578299"
+    }
+   ]
+  },
+  {
+   "id": 15492522934557,
+   "handle": "streetborn-big-paw-heavyweight-tee",
+   "title": "Streetborn Big Paw Heavyweight Tee",
+   "url": "https://shop.streetborn.org/products/streetborn-big-paw-heavyweight-tee",
+   "blurb": [
+    "Bring effortless streetwear style to your everyday wardrobe with this heavyweight tee. Its oversized fit and structured fabric create a timeless look that's easy to wear on its own or layered year-round. Built with durable construction and soft USA cotton, it's made to become a go-to favorite."
+   ],
+   "details": [
+    "100% USA cotton",
+    "Heather Grey is 90% USA cotton, 10% polyester",
+    "Charcoal Grey is 50% USA cotton, 50% polyester",
+    "Heavyweight fabric: 7.5 oz./yd.\u00b2 (245\u2013255 g/m\u00b2)",
+    "Oversized, relaxed fit with slight drop shoulders",
+    "Forward-thrusted shoulder seam for added comfort",
+    "Quarter-turned to help maintain a clean appearance",
+    "Reinforced double-needle stitching on the neck, sleeves, and bottom hem",
+    "Stretch-proof 1\u2033 collar",
+    "Blank product sourced from the USA"
+   ],
+   "options": [
+    {
+     "name": "Color",
+     "values": [
+      "Burgundy",
+      "Brown",
+      "Dark Grey"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL",
+      "7XL"
+     ]
+    }
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-burgundy-front-6ae7d332ed163.jpg?v=1793577793",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-brown-front-6ae7d332ec9a2.jpg?v=1793577794",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-dark-grey-front-6ae7d332ed1ef.jpg?v=1793577793",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-burgundy-back-6ae7d332ed811.jpg?v=1793577793",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-brown-back-6ae7d332ed7ad.jpg?v=1793577793",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-dark-grey-back-6ae7d332ed83d.jpg?v=1793577793"
+   ],
+   "variants": [
+    {
+     "id": 67937310048541,
+     "options": [
+      "Burgundy",
+      "S"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-burgundy-front-6ae7d332ed163.jpg?v=1793577793"
+    },
+    {
+     "id": 67937310081309,
+     "options": [
+      "Burgundy",
+      "M"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-burgundy-front-6ae7d332ed163.jpg?v=1793577793"
+    },
+    {
+     "id": 67937310114077,
+     "options": [
+      "Burgundy",
+      "L"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-burgundy-front-6ae7d332ed163.jpg?v=1793577793"
+    },
+    {
+     "id": 67937310146845,
+     "options": [
+      "Burgundy",
+      "XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-burgundy-front-6ae7d332ed163.jpg?v=1793577793"
+    },
+    {
+     "id": 67937310179613,
+     "options": [
+      "Burgundy",
+      "2XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-burgundy-front-6ae7d332ed163.jpg?v=1793577793"
+    },
+    {
+     "id": 67937310212381,
+     "options": [
+      "Burgundy",
+      "3XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-burgundy-front-6ae7d332ed163.jpg?v=1793577793"
+    },
+    {
+     "id": 67937310245149,
+     "options": [
+      "Burgundy",
+      "4XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-burgundy-front-6ae7d332ed163.jpg?v=1793577793"
+    },
+    {
+     "id": 67937310277917,
+     "options": [
+      "Burgundy",
+      "5XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-burgundy-front-6ae7d332ed163.jpg?v=1793577793"
+    },
+    {
+     "id": 67937310310685,
+     "options": [
+      "Burgundy",
+      "7XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-burgundy-front-6ae7d332ed163.jpg?v=1793577793"
+    },
+    {
+     "id": 67937310343453,
+     "options": [
+      "Brown",
+      "S"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-brown-front-6ae7d332ec9a2.jpg?v=1793577794"
+    },
+    {
+     "id": 67937310376221,
+     "options": [
+      "Brown",
+      "M"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-brown-front-6ae7d332ec9a2.jpg?v=1793577794"
+    },
+    {
+     "id": 67937310408989,
+     "options": [
+      "Brown",
+      "L"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-brown-front-6ae7d332ec9a2.jpg?v=1793577794"
+    },
+    {
+     "id": 67937310441757,
+     "options": [
+      "Brown",
+      "XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-brown-front-6ae7d332ec9a2.jpg?v=1793577794"
+    },
+    {
+     "id": 67937310474525,
+     "options": [
+      "Brown",
+      "2XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-brown-front-6ae7d332ec9a2.jpg?v=1793577794"
+    },
+    {
+     "id": 67937310507293,
+     "options": [
+      "Brown",
+      "3XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-brown-front-6ae7d332ec9a2.jpg?v=1793577794"
+    },
+    {
+     "id": 67937310540061,
+     "options": [
+      "Brown",
+      "4XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-brown-front-6ae7d332ec9a2.jpg?v=1793577794"
+    },
+    {
+     "id": 67937310572829,
+     "options": [
+      "Brown",
+      "5XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-brown-front-6ae7d332ec9a2.jpg?v=1793577794"
+    },
+    {
+     "id": 67937310605597,
+     "options": [
+      "Brown",
+      "7XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-brown-front-6ae7d332ec9a2.jpg?v=1793577794"
+    },
+    {
+     "id": 67937310638365,
+     "options": [
+      "Dark Grey",
+      "S"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-dark-grey-front-6ae7d332ed1ef.jpg?v=1793577793"
+    },
+    {
+     "id": 67937310671133,
+     "options": [
+      "Dark Grey",
+      "M"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-dark-grey-front-6ae7d332ed1ef.jpg?v=1793577793"
+    },
+    {
+     "id": 67937310703901,
+     "options": [
+      "Dark Grey",
+      "L"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-dark-grey-front-6ae7d332ed1ef.jpg?v=1793577793"
+    },
+    {
+     "id": 67937310736669,
+     "options": [
+      "Dark Grey",
+      "XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-dark-grey-front-6ae7d332ed1ef.jpg?v=1793577793"
+    },
+    {
+     "id": 67937310769437,
+     "options": [
+      "Dark Grey",
+      "2XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-dark-grey-front-6ae7d332ed1ef.jpg?v=1793577793"
+    },
+    {
+     "id": 67937310802205,
+     "options": [
+      "Dark Grey",
+      "3XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-dark-grey-front-6ae7d332ed1ef.jpg?v=1793577793"
+    },
+    {
+     "id": 67937310834973,
+     "options": [
+      "Dark Grey",
+      "4XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-dark-grey-front-6ae7d332ed1ef.jpg?v=1793577793"
+    },
+    {
+     "id": 67937310867741,
+     "options": [
+      "Dark Grey",
+      "5XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-dark-grey-front-6ae7d332ed1ef.jpg?v=1793577793"
+    },
+    {
+     "id": 67937310900509,
+     "options": [
+      "Dark Grey",
+      "7XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-dark-grey-front-6ae7d332ed1ef.jpg?v=1793577793"
+    }
+   ]
+  },
+  {
+   "id": 15492515987741,
+   "handle": "streetborn-front-back-boxy-crop-top",
+   "title": "Streetborn Front/Back Big Paw Cropped Tee",
+   "url": "https://shop.streetborn.org/products/streetborn-front-back-boxy-crop-top",
+   "blurb": [
+    "This cropped tee delivers a lived-in look with a soft heavyweight feel from the first wear. The garment-dyed finish creates rich color variation, while the oversized sleeves and boxy fit give it a relaxed, modern shape that\u2019s easy to style."
+   ],
+   "details": [
+    "100% ring-spun cotton",
+    "Fabric weight: 6.5 oz./yd.\u00b2 (220 g/m\u00b2)",
+    "Cropped, boxy fit",
+    "Oversized sleeves",
+    "Side-seamed construction",
+    "Double-needle cover-stitched seams",
+    "Soft garment-dyed finish with subtle color variation"
+   ],
+   "options": [
+    {
+     "name": "Size",
+     "values": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+     ]
+    }
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/womens-garment-dye-cropped-tee-washed-black-front-6ae7d0fdd8e82.jpg?v=1793577230",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/womens-garment-dye-cropped-tee-washed-black-back-6ae7d0fdda54f.jpg?v=1793577230",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/3.png?v=1793915692",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/womens-garment-dye-cropped-tee-washed-black-back-6ae7d0fddbb01.jpg?v=1793577230",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/womens-garment-dye-cropped-tee-washed-black-front-6ae7d0fddb091.jpg?v=1793577230"
+   ],
+   "variants": [
+    {
+     "id": 67937285669149,
+     "options": [
+      "S"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/womens-garment-dye-cropped-tee-washed-black-front-6ae7d0fdd8e82.jpg?v=1793577230"
+    },
+    {
+     "id": 67937285701917,
+     "options": [
+      "M"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/womens-garment-dye-cropped-tee-washed-black-front-6ae7d0fdd8e82.jpg?v=1793577230"
+    },
+    {
+     "id": 67937285734685,
+     "options": [
+      "L"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/womens-garment-dye-cropped-tee-washed-black-front-6ae7d0fdd8e82.jpg?v=1793577230"
+    },
+    {
+     "id": 67937285767453,
+     "options": [
+      "XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/womens-garment-dye-cropped-tee-washed-black-front-6ae7d0fdd8e82.jpg?v=1793577230"
+    },
+    {
+     "id": 67937285800221,
+     "options": [
+      "2XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/womens-garment-dye-cropped-tee-washed-black-front-6ae7d0fdd8e82.jpg?v=1793577230"
+    }
+   ]
+  },
+  {
+   "id": 15492513923357,
+   "handle": "oversized-drop-shoulder-big-pink-paw-tee",
+   "title": "Oversized Drop Shoulder Big Pink Paw Tee",
+   "url": "https://shop.streetborn.org/products/oversized-drop-shoulder-big-pink-paw-tee",
+   "blurb": [
+    "A heavyweight essential with a relaxed streetwear edge, this oversized tee is designed for everyday comfort and effortless styling. The garment-dyed finish creates a worn-in look from day one, while the boxy shape and dropped shoulders deliver a modern silhouette that pairs easily with any wardrobe.",
+    "\u00b7 100% USA cotton",
+    "\u00b7 Fabric weight: 7.5 oz./yd.\u00b2 (254 g/m\u00b2)",
+    "\u00b7 Oversized streetwear fit",
+    "\u00b7 Dropped shoulders and boxy silhouette",
+    "\u00b7 Garment-dyed finish",
+    "\u00b7 Vintage-washed colors",
+    "\u00b7 Double-needle stitched collar",
+    "\u00b7 Blank product assembled in the USA from globally sourced materials"
+   ],
+   "details": [],
+   "options": [
+    {
+     "name": "Size",
+     "values": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+     ]
+    }
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-garment-dyed-drop-shoulder-t-shirt-black-front-6ae7d0278a1ca.jpg?v=1793577011",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/4.png?v=1793915648",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-garment-dyed-drop-shoulder-t-shirt-black-back-6ae7d0278ab04.jpg?v=1793577011"
+   ],
+   "variants": [
+    {
+     "id": 67937253851421,
+     "options": [
+      "S"
+     ],
+     "price": 35.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-garment-dyed-drop-shoulder-t-shirt-black-front-6ae7d0278a1ca.jpg?v=1793577011"
+    },
+    {
+     "id": 67937253884189,
+     "options": [
+      "M"
+     ],
+     "price": 35.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-garment-dyed-drop-shoulder-t-shirt-black-front-6ae7d0278a1ca.jpg?v=1793577011"
+    },
+    {
+     "id": 67937253916957,
+     "options": [
+      "L"
+     ],
+     "price": 35.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-garment-dyed-drop-shoulder-t-shirt-black-front-6ae7d0278a1ca.jpg?v=1793577011"
+    },
+    {
+     "id": 67937253949725,
+     "options": [
+      "XL"
+     ],
+     "price": 35.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-garment-dyed-drop-shoulder-t-shirt-black-front-6ae7d0278a1ca.jpg?v=1793577011"
+    },
+    {
+     "id": 67937253982493,
+     "options": [
+      "2XL"
+     ],
+     "price": 35.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-garment-dyed-drop-shoulder-t-shirt-black-front-6ae7d0278a1ca.jpg?v=1793577011"
+    }
+   ]
+  },
+  {
+   "id": 15485309813021,
+   "handle": "creature-heavyweight-tee",
+   "title": "Creature Heavyweight Tee",
+   "url": "https://shop.streetborn.org/products/creature-heavyweight-tee",
+   "blurb": [
+    "Show off love for your favorite busted kitten, Creature.",
+    "Bring effortless streetwear style to your everyday wardrobe with this heavyweight tee by Shaka Wear. Its oversized fit and structured fabric create a timeless look that's easy to wear on its own or layered year-round. Built with durable construction and soft USA cotton, it's made to become a go-to favorite."
+   ],
+   "details": [
+    "100% USA cotton",
+    "Heather Grey is 90% USA cotton, 10% polyester",
+    "Charcoal Grey is 50% USA cotton, 50% polyester",
+    "Heavyweight fabric: 7.5 oz./yd.\u00b2 (245\u2013255 g/m\u00b2)",
+    "Oversized, relaxed fit with slight drop shoulders",
+    "Forward-thrusted shoulder seam for added comfort",
+    "Quarter-turned to help maintain a clean appearance",
+    "Reinforced double-needle stitching on the neck, sleeves, and bottom hem",
+    "Stretch-proof 1\u2033 collar",
+    "Blank product sourced from the USA"
+   ],
+   "options": [
+    {
+     "name": "Color",
+     "values": [
+      "Powder Pink",
+      "White"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+     ]
+    }
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-powder-pink-front-6ae39f9e93df5.jpg?v=1793302440",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/7.png?v=1793915542",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-white-front-6ae39f9e94f2c.jpg?v=1793302441",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-powder-pink-back-6ae39f9e9598b.jpg?v=1793302440",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-white-back-6ae39f9e959d3.jpg?v=1793302441"
+   ],
+   "variants": [
+    {
+     "id": 67911547126045,
+     "options": [
+      "Powder Pink",
+      "S"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-powder-pink-front-6ae39f9e93df5.jpg?v=1793302440"
+    },
+    {
+     "id": 67911547158813,
+     "options": [
+      "Powder Pink",
+      "M"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-powder-pink-front-6ae39f9e93df5.jpg?v=1793302440"
+    },
+    {
+     "id": 67911547191581,
+     "options": [
+      "Powder Pink",
+      "L"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-powder-pink-front-6ae39f9e93df5.jpg?v=1793302440"
+    },
+    {
+     "id": 67911547224349,
+     "options": [
+      "Powder Pink",
+      "XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-powder-pink-front-6ae39f9e93df5.jpg?v=1793302440"
+    },
+    {
+     "id": 67911547257117,
+     "options": [
+      "Powder Pink",
+      "2XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-powder-pink-front-6ae39f9e93df5.jpg?v=1793302440"
+    },
+    {
+     "id": 67911547289885,
+     "options": [
+      "Powder Pink",
+      "3XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-powder-pink-front-6ae39f9e93df5.jpg?v=1793302440"
+    },
+    {
+     "id": 67911547322653,
+     "options": [
+      "Powder Pink",
+      "4XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-powder-pink-front-6ae39f9e93df5.jpg?v=1793302440"
+    },
+    {
+     "id": 67911547355421,
+     "options": [
+      "Powder Pink",
+      "5XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-powder-pink-front-6ae39f9e93df5.jpg?v=1793302440"
+    },
+    {
+     "id": 67911547388189,
+     "options": [
+      "White",
+      "S"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-white-front-6ae39f9e94f2c.jpg?v=1793302441"
+    },
+    {
+     "id": 67911547420957,
+     "options": [
+      "White",
+      "M"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-white-front-6ae39f9e94f2c.jpg?v=1793302441"
+    },
+    {
+     "id": 67911547453725,
+     "options": [
+      "White",
+      "L"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-white-front-6ae39f9e94f2c.jpg?v=1793302441"
+    },
+    {
+     "id": 67911547486493,
+     "options": [
+      "White",
+      "XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-white-front-6ae39f9e94f2c.jpg?v=1793302441"
+    },
+    {
+     "id": 67911547519261,
+     "options": [
+      "White",
+      "2XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-white-front-6ae39f9e94f2c.jpg?v=1793302441"
+    },
+    {
+     "id": 67911547552029,
+     "options": [
+      "White",
+      "3XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-white-front-6ae39f9e94f2c.jpg?v=1793302441"
+    },
+    {
+     "id": 67911547584797,
+     "options": [
+      "White",
+      "4XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-white-front-6ae39f9e94f2c.jpg?v=1793302441"
+    },
+    {
+     "id": 67911547617565,
+     "options": [
+      "White",
+      "5XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-max-heavyweight-short-sleeve-white-front-6ae39f9e94f2c.jpg?v=1793302441"
+    }
+   ]
+  },
+  {
+   "id": 15483022213405,
+   "handle": "offset-front-back-paw-streetborn-tee",
+   "title": "Offset Front/Back Big Paw Streetborn Tee",
+   "url": "https://shop.streetborn.org/products/offset-front-back-paw-streetborn-tee",
+   "blurb": [
+    "A heavyweight everyday tee with a classic fit and sturdy feel. Its easy-to-wear shape works with laid-back outfits, streetwear looks, and everyday rotation, while thoughtful construction details add comfort and durability.",
+    "\u00b7 100% USA cotton",
+    "\u00b7 Charcoal Grey, Safety Green, and Lime are 50% cotton and 50% polyester",
+    "\u00b7 Fabric weight: 6 oz./yd.\u00b2 (203 g/m\u00b2)",
+    "\u00b7 18 singles",
+    "\u00b7 Classic fit",
+    "\u00b7 Forward-thrusted shoulder seam",
+    "\u00b7 7/8\u2033 seamless, non-topstitched collar",
+    "\u00b7 Shoulder-to-shoulder neck tape",
+    "\u00b7 1\u2033 double-needle stitched sleeves and bottom hems",
+    "\u00b7 Quarter-turned to eliminate center crease",
+    "\u00b7 Blank product sourced from the USA"
+   ],
+   "details": [],
+   "options": [
+    {
+     "name": "Color",
+     "values": [
+      "Burgundy",
+      "Brown",
+      "Dark Grey"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+     ]
+    }
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-active-t-shirt-burgundy-front-6ae27f8aa5cb1.png?v=1793228707",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-active-t-shirt-brown-front-6ae27f8aa5740.png?v=1793228707",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-active-t-shirt-dark-grey-front-6ae27f8aa5cef.png?v=1793228707",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-active-t-shirt-burgundy-back-6ae27f8aa6139.png?v=1793228707",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-active-t-shirt-brown-back-6ae27f8aa60fe.png?v=1793228707",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-active-t-shirt-dark-grey-back-6ae27f8aa6162.png?v=1793228707"
+   ],
+   "variants": [
+    {
+     "id": 67898443858205,
+     "options": [
+      "Burgundy",
+      "S"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-active-t-shirt-burgundy-front-6ae27f8aa5cb1.png?v=1793228707"
+    },
+    {
+     "id": 67898443890973,
+     "options": [
+      "Burgundy",
+      "M"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-active-t-shirt-burgundy-front-6ae27f8aa5cb1.png?v=1793228707"
+    },
+    {
+     "id": 67898443923741,
+     "options": [
+      "Burgundy",
+      "L"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-active-t-shirt-burgundy-front-6ae27f8aa5cb1.png?v=1793228707"
+    },
+    {
+     "id": 67898443956509,
+     "options": [
+      "Burgundy",
+      "XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-active-t-shirt-burgundy-front-6ae27f8aa5cb1.png?v=1793228707"
+    },
+    {
+     "id": 67898443989277,
+     "options": [
+      "Burgundy",
+      "2XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-active-t-shirt-burgundy-front-6ae27f8aa5cb1.png?v=1793228707"
+    },
+    {
+     "id": 67898444022045,
+     "options": [
+      "Burgundy",
+      "3XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-active-t-shirt-burgundy-front-6ae27f8aa5cb1.png?v=1793228707"
+    },
+    {
+     "id": 67898444054813,
+     "options": [
+      "Burgundy",
+      "4XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-active-t-shirt-burgundy-front-6ae27f8aa5cb1.png?v=1793228707"
+    },
+    {
+     "id": 67898444087581,
+     "options": [
+      "Burgundy",
+      "5XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-active-t-shirt-burgundy-front-6ae27f8aa5cb1.png?v=1793228707"
+    },
+    {
+     "id": 67898444120349,
+     "options": [
+      "Brown",
+      "S"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-active-t-shirt-brown-front-6ae27f8aa5740.png?v=1793228707"
+    },
+    {
+     "id": 67898444153117,
+     "options": [
+      "Brown",
+      "M"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-active-t-shirt-brown-front-6ae27f8aa5740.png?v=1793228707"
+    },
+    {
+     "id": 67898444185885,
+     "options": [
+      "Brown",
+      "L"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-active-t-shirt-brown-front-6ae27f8aa5740.png?v=1793228707"
+    },
+    {
+     "id": 67898444218653,
+     "options": [
+      "Brown",
+      "XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-active-t-shirt-brown-front-6ae27f8aa5740.png?v=1793228707"
+    },
+    {
+     "id": 67898444251421,
+     "options": [
+      "Brown",
+      "2XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-active-t-shirt-brown-front-6ae27f8aa5740.png?v=1793228707"
+    },
+    {
+     "id": 67898444284189,
+     "options": [
+      "Brown",
+      "3XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-active-t-shirt-brown-front-6ae27f8aa5740.png?v=1793228707"
+    },
+    {
+     "id": 67898444316957,
+     "options": [
+      "Brown",
+      "4XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-active-t-shirt-brown-front-6ae27f8aa5740.png?v=1793228707"
+    },
+    {
+     "id": 67898444349725,
+     "options": [
+      "Brown",
+      "5XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-active-t-shirt-brown-front-6ae27f8aa5740.png?v=1793228707"
+    },
+    {
+     "id": 67898444382493,
+     "options": [
+      "Dark Grey",
+      "S"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-active-t-shirt-dark-grey-front-6ae27f8aa5cef.png?v=1793228707"
+    },
+    {
+     "id": 67898444415261,
+     "options": [
+      "Dark Grey",
+      "M"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-active-t-shirt-dark-grey-front-6ae27f8aa5cef.png?v=1793228707"
+    },
+    {
+     "id": 67898444448029,
+     "options": [
+      "Dark Grey",
+      "L"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-active-t-shirt-dark-grey-front-6ae27f8aa5cef.png?v=1793228707"
+    },
+    {
+     "id": 67898444480797,
+     "options": [
+      "Dark Grey",
+      "XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-active-t-shirt-dark-grey-front-6ae27f8aa5cef.png?v=1793228707"
+    },
+    {
+     "id": 67898444513565,
+     "options": [
+      "Dark Grey",
+      "2XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-active-t-shirt-dark-grey-front-6ae27f8aa5cef.png?v=1793228707"
+    },
+    {
+     "id": 67898444546333,
+     "options": [
+      "Dark Grey",
+      "3XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-active-t-shirt-dark-grey-front-6ae27f8aa5cef.png?v=1793228707"
+    },
+    {
+     "id": 67898444579101,
+     "options": [
+      "Dark Grey",
+      "4XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-active-t-shirt-dark-grey-front-6ae27f8aa5cef.png?v=1793228707"
+    },
+    {
+     "id": 67898444611869,
+     "options": [
+      "Dark Grey",
+      "5XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-active-t-shirt-dark-grey-front-6ae27f8aa5cef.png?v=1793228707"
+    }
+   ]
+  },
+  {
+   "id": 15483022049565,
+   "handle": "pink-and-camo-big-paw-streetborn-heavyweight-hoodie",
+   "title": "Pink and Camo Big Paw Streetborn Heavyweight Hoodie",
+   "url": "https://shop.streetborn.org/products/pink-and-camo-big-paw-streetborn-heavyweight-hoodie",
+   "blurb": [
+    "Built for comfort and everyday wear, this heavyweight hoodie delivers warmth without feeling bulky. The soft fleece lining and relaxed fit make it easy to layer, whether you\u2019re heading out or staying in. A dependable staple that works across seasons and styles.",
+    "\u00b7 Cotton and polyester blend fleece fabric",
+    "\u00b7 Fabric weight: 10 oz./yd\u00b2 (339 g/m\u00b2)",
+    "\u00b7 Relaxed fit for easy layering",
+    "\u00b7 Soft fleece-lined hood for added warmth",
+    "\u00b7 Ribbed cuffs and waistband for a secure feel",
+    "\u00b7 Durable double-stitched seams",
+    "\u00b7 Tear-away label for added comfort",
+    "\u00b7 Blank product sourced from Pakistan",
+    "For camo color options, slight variations in lighter design areas may occur due to the fabric pattern."
+   ],
+   "details": [],
+   "options": [
+    {
+     "name": "Size",
+     "values": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+     ]
+    }
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/1.png?v=1793915465",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/2.png?v=1793915471",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-hooded-sweatshirt-darkwood-tree-camo-front-6aed43f9a9e2c.jpg?v=1793934337",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-hooded-sweatshirt-darkwood-tree-camo-back-6aed43f9ab05e.jpg?v=1793934337"
+   ],
+   "variants": [
+    {
+     "id": 67898442907933,
+     "options": [
+      "XS"
+     ],
+     "price": 50.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-hooded-sweatshirt-darkwood-tree-camo-front-6aed43f9a9e2c.jpg?v=1793934337"
+    },
+    {
+     "id": 67898442940701,
+     "options": [
+      "S"
+     ],
+     "price": 50.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-hooded-sweatshirt-darkwood-tree-camo-front-6aed43f9a9e2c.jpg?v=1793934337"
+    },
+    {
+     "id": 67898442973469,
+     "options": [
+      "M"
+     ],
+     "price": 50.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-hooded-sweatshirt-darkwood-tree-camo-front-6aed43f9a9e2c.jpg?v=1793934337"
+    },
+    {
+     "id": 67898443006237,
+     "options": [
+      "L"
+     ],
+     "price": 50.0,
+     "available": false,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-hooded-sweatshirt-darkwood-tree-camo-front-6aed43f9a9e2c.jpg?v=1793934337"
+    },
+    {
+     "id": 67898443039005,
+     "options": [
+      "XL"
+     ],
+     "price": 50.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-hooded-sweatshirt-darkwood-tree-camo-front-6aed43f9a9e2c.jpg?v=1793934337"
+    },
+    {
+     "id": 67898443071773,
+     "options": [
+      "2XL"
+     ],
+     "price": 50.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-hooded-sweatshirt-darkwood-tree-camo-front-6aed43f9a9e2c.jpg?v=1793934337"
+    },
+    {
+     "id": 67898443104541,
+     "options": [
+      "3XL"
+     ],
+     "price": 50.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-hooded-sweatshirt-darkwood-tree-camo-front-6aed43f9a9e2c.jpg?v=1793934337"
+    }
+   ]
+  },
+  {
+   "id": 15483021852957,
+   "handle": "boxy-streetborn-front-back-tee",
+   "title": "Boxy Streetborn Front/Back Big Paw Tee",
+   "url": "https://shop.streetborn.org/products/boxy-streetborn-front-back-tee",
+   "blurb": [
+    "Bring a modern streetwear feel to your everyday rotation with this boxy t-shirt. The wide body, dropped shoulders, and roomy sleeves create a relaxed silhouette that works effortlessly with casual and urban looks.",
+    "\u00b7 100% cotton",
+    "\u00b7 Fabric weight: 5.3 oz./yd.\u00b2 (180 g/m\u00b2)",
+    "\u00b7 Square, relaxed silhouette with a wide cut",
+    "\u00b7 Dropped shoulders and wide sleeves",
+    "\u00b7 Ribbed crew neck",
+    "\u00b7 Double-needle topstitched hems",
+    "\u00b7 Blank product sourced from Mexico"
+   ],
+   "details": [],
+   "options": [
+    {
+     "name": "Color",
+     "values": [
+      "Heather Grey",
+      "White"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+     ]
+    }
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/boxy-fit-tee-heather-grey-front-6ae27e24c66eb.jpg?v=1793228346",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/boxy-fit-tee-heather-grey-back-6ae27e24c7e0a.jpg?v=1793228346",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/9.png?v=1793916208",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/10.png?v=1793916213",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/boxy-fit-tee-white-front-6ae27e24c73e8.jpg?v=1793228346",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/boxy-fit-tee-white-back-6ae27e24c7e52.jpg?v=1793228346"
+   ],
+   "variants": [
+    {
+     "id": 67898442055965,
+     "options": [
+      "Heather Grey",
+      "S"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/boxy-fit-tee-heather-grey-front-6ae27e24c66eb.jpg?v=1793228346"
+    },
+    {
+     "id": 67898442088733,
+     "options": [
+      "Heather Grey",
+      "M"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/boxy-fit-tee-heather-grey-front-6ae27e24c66eb.jpg?v=1793228346"
+    },
+    {
+     "id": 67898442121501,
+     "options": [
+      "Heather Grey",
+      "L"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/boxy-fit-tee-heather-grey-front-6ae27e24c66eb.jpg?v=1793228346"
+    },
+    {
+     "id": 67898442154269,
+     "options": [
+      "Heather Grey",
+      "XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/boxy-fit-tee-heather-grey-front-6ae27e24c66eb.jpg?v=1793228346"
+    },
+    {
+     "id": 67898442187037,
+     "options": [
+      "Heather Grey",
+      "2XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/boxy-fit-tee-heather-grey-front-6ae27e24c66eb.jpg?v=1793228346"
+    },
+    {
+     "id": 67898442219805,
+     "options": [
+      "White",
+      "S"
+     ],
+     "price": 30.0,
+     "available": false,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/boxy-fit-tee-white-front-6ae27e24c73e8.jpg?v=1793228346"
+    },
+    {
+     "id": 67898442252573,
+     "options": [
+      "White",
+      "M"
+     ],
+     "price": 30.0,
+     "available": false,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/boxy-fit-tee-white-front-6ae27e24c73e8.jpg?v=1793228346"
+    },
+    {
+     "id": 67898442285341,
+     "options": [
+      "White",
+      "L"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/boxy-fit-tee-white-front-6ae27e24c73e8.jpg?v=1793228346"
+    },
+    {
+     "id": 67898442318109,
+     "options": [
+      "White",
+      "XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/boxy-fit-tee-white-front-6ae27e24c73e8.jpg?v=1793228346"
+    },
+    {
+     "id": 67898442350877,
+     "options": [
+      "White",
+      "2XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/boxy-fit-tee-white-front-6ae27e24c73e8.jpg?v=1793228346"
+    }
+   ]
+  }
+ ]
+}
