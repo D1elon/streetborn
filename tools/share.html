@@ -1,0 +1,53 @@
+<!doctype html>
+<!-- The link-preview picture (what shows when the site is shared in Messages, Instagram, etc.).
+     1200 x 630. Render it to site/assets/img/share.jpg with:  python3 tools/share.py -->
+<meta charset="utf-8">
+<style>
+@font-face{font-family:"Streetborn";src:url("../site/assets/fonts/tan-twilight.woff2") format("woff2")}
+@font-face{font-family:"Space Grotesk";src:url("../site/assets/fonts/space-grotesk-700.woff2") format("woff2");font-weight:700}
+*{box-sizing:border-box;margin:0}
+html,body{width:1200px;height:630px;overflow:hidden}
+body{position:relative;background:#3e1920;color:#f7f7f7;font-family:"Streetborn",serif;
+  background-image:radial-gradient(900px 620px at 78% 46%,rgba(115,80,93,.55),transparent 70%)}
+/* grain-free, flat colour: link previews get re-compressed hard */
+
+.sun{position:absolute;right:-52px;top:22px;width:560px;height:560px;border-radius:50%;
+  background:repeating-conic-gradient(from 6deg,#d4b8c8 0 9deg,#73505d 9deg 18deg);
+  -webkit-mask:radial-gradient(circle,#000 0 69%,transparent 70%);mask:radial-gradient(circle,#000 0 69%,transparent 70%)}
+.sun::after{content:"";position:absolute;inset:27%;border-radius:50%;background:#f2e4ec}
+.cat{position:absolute;right:52px;bottom:38px;height:540px;filter:drop-shadow(0 18px 0 rgba(34,20,2,.28))}
+
+.top{position:absolute;left:70px;top:58px;display:flex;align-items:center;gap:18px;
+  font:700 21px/1 "Space Grotesk",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#f2e4ec}
+.top img{width:66px;height:auto}
+.top i{width:10px;height:10px;border-radius:50%;background:#d4b8c8}
+
+.copy{position:absolute;left:66px;top:196px;width:640px}
+.name{font-size:108px;line-height:1.1;letter-spacing:-.01em;white-space:nowrap}
+.name b,.tag b{font-weight:400}
+.name b{color:#d4b8c8}
+.tag{margin-top:14px;font-size:42px;line-height:1.22;color:#d4b8c8;max-width:540px}
+.tag b{color:#f7f7f7}
+
+.tape{position:absolute;left:-40px;right:-40px;white-space:nowrap;text-align:center;border-block:3px solid #221402}
+.tape--back{bottom:30px;background:#faf9dd;color:#221402;padding:15px 0;transform:rotate(4deg);
+  font:700 17px/1 "Space Grotesk",sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.tape--front{bottom:26px;background:#d4b8c8;color:#221402;padding:20px 0 15px;transform:rotate(-1.8deg);
+  font-size:38px;line-height:1;box-shadow:0 12px 28px rgba(20,10,2,.4)}
+.tape span{margin:0 .55em}
+.floor{position:absolute;left:0;right:0;bottom:0;height:26px;background:#221402}
+</style>
+
+<div class="sun"></div>
+<img class="cat" src="../site/assets/img/aegon.webp" alt="">
+
+<div class="top"><img src="../site/assets/img/logo.webp" alt=""><span>cat rescue</span><i></i><span>richmond, va</span></div>
+
+<div class="copy">
+  <div class="name">streetborn<b>.</b></div>
+  <div class="tag">radical cat welfare built by community<b>.</b></div>
+</div>
+
+<div class="floor"></div>
+<div class="tape tape--back">foster-based 501(c)(3) &nbsp;·&nbsp; richmond, virginia &nbsp;·&nbsp; foster-based 501(c)(3) &nbsp;·&nbsp; richmond, virginia &nbsp;·&nbsp; foster-based 501(c)(3) &nbsp;·&nbsp; richmond, virginia &nbsp;·&nbsp; foster-based 501(c)(3)</div>
+<div class="tape tape--front"><span>adopt</span>✦<span>foster</span>✦<span>donate</span>✦<span>volunteer</span>✦<span>adopt</span>✦<span>foster</span>✦<span>donate</span>✦<span>volunteer</span></div>

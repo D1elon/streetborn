@@ -22,6 +22,9 @@ ROOT = Path(__file__).parent
 SRC = ROOT / "src"
 OUT = ROOT / "site"
 VERSION = str(int(time.time()))  # cache-buster for css/js
+# Where the site lives. Link previews (the picture + title shown when a page is shared) need full
+# addresses, so change this when the site moves to its real domain, then run build.py again.
+SITE_URL = "https://streetborn.dyl-harrell.workers.dev"
 
 
 def parse(text):
@@ -59,6 +62,7 @@ def main():
         html = (layout
                 .replace("{{title}}", f"{title} · Streetborn Cat Rescue" if slug != "index" else "Streetborn · cat rescue · Richmond, VA")
                 .replace("{{desc}}", meta.get("desc", "Radical cat welfare built by community. A foster-based 501(c)(3) cat rescue in Richmond, Virginia."))
+                .replace("{{site}}", SITE_URL)
                 .replace("{{slug}}", slug)
                 .replace("{{url}}", "" if slug == "index" else f"{slug}.html")
                 .replace("{{content}}", body)

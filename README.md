@@ -56,5 +56,10 @@ All of it lives in `site/assets/js/fx.js` and is optional: the site works withou
 - Type `meow` anywhere (with a keyboard) for zoomies.
 - `site/manifest.webmanifest` + icons make "Add to Home Screen" look right.
 
+The picture shown when a link to the site is shared (Messages, Instagram, Facebook...) is
+`site/assets/img/share.jpg`. Its design is `tools/share.html`; `python3 tools/share.py` re-renders it
+(needs Chrome and Pillow). The preview needs the site's full address: set `SITE_URL` in `build.py`
+when the site moves to its real domain.
+
 `tools/audit.js` is a dev-only layout checker (clipped text, overflow, tiny tap targets). It is not part
 of the site; instructions are at the top of the file.
