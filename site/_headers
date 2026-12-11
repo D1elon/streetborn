@@ -20,3 +20,8 @@
 # cat / merch / event lists: reuse for 5 minutes, refresh in the background after that
 /data/*
   Cache-Control: public, max-age=300, stale-while-revalidate=86400
+
+# Keep search engines off the preview address (streetborn.dyl-harrell.workers.dev and its version previews).
+# This rule only matches *.workers.dev hosts, so streetborn.org stays searchable at launch with nothing to undo.
+https://:worker.:subdomain.workers.dev/*
+  X-Robots-Tag: noindex
