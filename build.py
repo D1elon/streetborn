@@ -32,7 +32,7 @@ OUT = ROOT / "site"
 VERSION = str(int(time.time()))  # cache-buster for css/js
 # Where the site lives. Link previews (the picture + title shown when a page is shared) need full
 # addresses, so change this when the site moves to its real domain, then run build.py again.
-SITE_URL = "https://streetborn.dyl-harrell.workers.dev"
+SITE_URL = "https://streetborn.dylan-aba.workers.dev"
 
 
 # old address -> new page (keep in step with site/_redirects)
