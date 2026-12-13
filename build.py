@@ -35,6 +35,10 @@ VERSION = str(int(time.time()))  # cache-buster for css/js
 SITE_URL = "https://streetborn.dyl-harrell.workers.dev"
 
 
+# old address -> new page (keep in step with site/_redirects)
+MOVED = {"support": "donate", "cart": "shop"}
+
+
 def parse(text):
     m = re.match(r"\s*---\n(.*?)\n---\n(.*)", text, re.S)
     meta = dict(re.findall(r"^(\w+):\s*(.*)$", m.group(1), re.M)) if m else {}
@@ -126,6 +130,16 @@ def main():
         f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n")
     print("built sitemap.xml, robots.txt")
+    # Old addresses that moved. Cloudflare uses site/_redirects; these small pages do the same job
+    # on hosts that ignore that file (GitHub Pages).
+    for old, new in MOVED.items():
+        (OUT / old).mkdir(exist_ok=True)
+        (OUT / old / "index.html").write_text(
+            f'<!doctype html><meta charset="utf-8"><title>Moved</title>'
+            f'<link rel="canonical" href="{SITE_URL}/{new}"><meta name="robots" content="noindex">'
+            f'<meta http-equiv="refresh" content="0; url=../{new}">'
+            f'<a href="../{new}">This page has moved.</a>\n')
+    print("built", len(MOVED), "moved-page stand-ins")
 
 
 if __name__ == "__main__":

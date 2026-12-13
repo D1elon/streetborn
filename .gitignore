@@ -8,3 +8,5 @@ site/_audit.js
 site/*.html
 site/sitemap.xml
 site/robots.txt
+site/support/
+site/cart/
