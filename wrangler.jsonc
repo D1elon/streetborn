@@ -6,6 +6,8 @@
   // the pages are assembled from src/ + content/ on every deploy (so an edit made in the CMS goes live)
   "build": { "command": "python3 build.py" },
   "assets": {
-    "directory": "./site"
+    "directory": "./site",
+    // a missing address shows site/404.html (built from src/pages/404.html)
+    "not_found_handling": "404-page"
   }
 }

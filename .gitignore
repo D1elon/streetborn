@@ -6,3 +6,5 @@ site/_audit.js
 
 # built pages: made by build.py (Cloudflare and GitHub Pages build them on every deploy)
 site/*.html
+site/sitemap.xml
+site/robots.txt

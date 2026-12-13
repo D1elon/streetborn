@@ -91,6 +91,7 @@ def split_rise(html):
 
 def main():
     layout = (SRC / "layout.html").read_text()
+    listed = []
     for page in sorted((SRC / "pages").glob("*.html")):
         meta, body = parse(page.read_text())
         slug = page.stem
@@ -104,14 +105,27 @@ def main():
                 .replace("{{desc}}", meta.get("desc", "Radical cat welfare built by community. A foster-based 501(c)(3) cat rescue in Richmond, Virginia."))
                 .replace("{{site}}", SITE_URL)
                 .replace("{{slug}}", slug)
-                .replace("{{url}}", "" if slug == "index" else f"{slug}.html")
+                .replace("{{url}}", "" if slug == "index" else slug)
                 .replace("{{content}}", fill(body, slug))
                 .replace("{{scripts}}", scripts)
                 .replace("{{v}}", VERSION))
         # mark the current nav link
         html = html.replace(f'data-nav="{slug}"', f'data-nav="{slug}" aria-current="page"')
+        if slug == "404":
+            # shown for any missing address, however deep, so its links must start from the top of the site
+            html = html.replace("<head>", '<head>\n<base href="/">\n<meta name="robots" content="noindex">', 1)
+            html = re.sub(r'<link rel="canonical"[^>]*>\n|<meta property="og:url"[^>]*>\n', "", html)
+        else:
+            listed.append("" if slug == "index" else slug)
         (OUT / f"{slug}.html").write_text(split_rise(html))
         print("built", f"{slug}.html")
+    # for search engines: the list of pages, and where to find it
+    urls = "".join(f"  <url><loc>{SITE_URL}/{u}</loc></url>\n" for u in sorted(listed))
+    (OUT / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
+    (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n")
+    print("built sitemap.xml, robots.txt")
 
 
 if __name__ == "__main__":

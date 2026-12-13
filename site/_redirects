@@ -1,0 +1,9 @@
+# Addresses from the old WordPress site that have a new home (Cloudflare reads this file).
+/support        /donate   301
+/support/       /donate   301
+/cart           /shop     301
+/cart/          /shop     301
+/2026/08/03/hello-world/  /  301
+/feed/          /         301
+/home           /         301
+/home/          /         301
