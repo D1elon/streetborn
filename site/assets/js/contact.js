@@ -4,7 +4,7 @@
    receive the messages) and paste it below. The key is public by design: it can only send
    mail to that one inbox. */
 (() => {
-  const ACCESS_KEY = ''; // looks like 'xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx'
+  const ACCESS_KEY = 'fd92375c-0f62-44ef-a2ae-7cc76342d8b4'; // public key (Web3Forms account: the rescue's Workspace)
 
   const form = document.getElementById('contact-form');
   const note = form.querySelector('[data-form-note]');
