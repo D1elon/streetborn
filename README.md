@@ -4,9 +4,10 @@ Static rebuild of streetborn.org. Same fonts, palette, photos, logo and copy; ne
 on-site cat profiles + merch.
 
 ```
-site/         the deployable website (upload this folder to any static host)
+site/         the deployable website (css, js, photos, data; the .html pages are built into it)
 src/          page templates: layout.html + pages/*.html
-build.py      python3 build.py  -> regenerates site/*.html from src/
+content/      the words and photos of each page (what the editor changes)
+build.py      python3 build.py  -> builds site/*.html from src/ + content/
 sync.py       python3 sync.py   -> refreshes site/data/cats.json + products.json
 ```
 
@@ -17,6 +18,12 @@ sync.py       python3 sync.py   -> refreshes site/data/cats.json + products.json
 - **GitHub Pages**: `.github/workflows/pages.yml` publishes the same folder on every push to `main`.
 
 ## Preview locally
+
+The built pages are not kept in git, so build first:
+
+```bash
+python3 build.py
+```
 
 ```bash
 python3 -m http.server 4173 --directory site
@@ -32,15 +39,32 @@ Then open http://localhost:4173
 - **Shop** — `sync.py` pulls the Shopify catalogue into `site/data/products.json`. Visitors pick a
   size/color and add to a bag on-site; "Checkout" hands the bag to the real Shopify checkout at
   shop.streetborn.org. No API keys anywhere.
-- **Events** — edit `site/data/events.json`. Past events move to "previously" on their own.
+- **Events** — `site/data/events.json`, edited through the editor (below). Past events move to "previously" on their own.
 - **Donate** — links to Givebutter / Chewy / Amazon wishlists, same as before.
-- **Contact form** — needs a form endpoint. Paste one into `site/assets/js/contact.js` (`ENDPOINT`).
+- **Contact form** — posts to a Google Apps Script in Streetborn's Google Workspace, which emails the
+  rescue's inbox and logs each message in a Sheet. The script and its set-up steps are in
+  `tools/contact-form.gs`; its URL goes in `site/assets/js/contact.js` (`ENDPOINT`).
 
-Run `python3 sync.py` before deploying (or nightly on the host) to keep bios, fees and merch stock current.
+`.github/workflows/sync.yml` runs `python3 sync.py` every hour and publishes when the cats or the merch
+changed, so new products and updated bios appear on their own. You can also run it by hand.
 
 `sync.py` also saves small WebP copies of the cat photos into `site/assets/cats/` (it needs Pillow:
 `pip install pillow`). Cards and the gallery strip use those; the big gallery photo is still the
 original from Shelterluv. A cat or photo added since the last sync shows the original until you sync again.
+
+## Editing without code (the CMS)
+
+The rescue edits events, page text and photos at https://app.pagescms.org (Pages CMS). It saves straight
+to this repository, and both hosts rebuild in about a minute. `EDITING.md` is the guide for editors.
+
+- `.pages.yml` describes the editor's forms. It is generated: run `python3 tools/cms.py`.
+- A page's editable bits are the elements marked `data-edit="s1.heading"` (plain text),
+  `data-edit-html` (may contain tags) or `data-edit-img` (photo) in `src/pages/*.html`; their values are in
+  `content/<page>.json`. To make something else editable, add a marker and a value, then run `tools/cms.py`.
+- Photos uploaded through the editor land in `site/assets/img/` and are shrunk by
+  `.github/workflows/photos.yml` (`tools/shrink.py`).
+- Set-up: install the Pages CMS GitHub App on this repository only, then invite editors by email from the
+  editor's Collaborators page. Editors need no GitHub account and get no access to the code.
 
 ## The fun layer
 

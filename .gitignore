@@ -3,3 +3,6 @@ __pycache__/
 .DS_Store
 .claude/settings.local.json
 site/_audit.js
+
+# built pages: made by build.py (Cloudflare and GitHub Pages build them on every deploy)
+site/*.html
