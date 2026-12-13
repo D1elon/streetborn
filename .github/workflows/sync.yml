@@ -1,10 +1,10 @@
 name: Sync cats and merch
 
-# Every hour: pull the adoptable cats (Shelterluv) and the merch (Shopify) into site/data/.
+# Twice an hour: pull the adoptable cats (Shelterluv) and the merch (Shopify) into site/data/.
 # If something changed, the update is committed and the site republishes itself.
 on:
   schedule:
-    - cron: "17 * * * *"
+    - cron: "7,37 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
