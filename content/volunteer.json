@@ -1,0 +1,33 @@
+{
+  "s1": {
+    "label": "Get a little cat hair on your clothes",
+    "heading": "volunteer",
+    "text": "Streetborn is a proud partner of Petco Love. We have cats available for adoption at the Petco in Chester located at: <a class=\"link\" href=\"https://maps.google.com/?q=12611+Rte+1,+Chester,+VA+23831\" target=\"_blank\" rel=\"noopener\">12611 Rte 1, Chester, VA 23831</a>.",
+    "photo": {
+      "image": "assets/img/petco.webp",
+      "alt": "Petco Love — a nonprofit changing lives"
+    }
+  },
+  "s2": {
+    "label": "The gig",
+    "heading": "what does volunteering at Petco look like?",
+    "text": "We are actively looking for volunteers to help care for cats and find them their forever homes! No professional animal-care experience is required – we’ll teach you our routines and protocols. We simply ask that volunteers are dependable, comfortable working around cats with different personalities and needs, willing to follow Streetborn’s care and sanitation procedures, and ready to get a little cat hair on their clothes.",
+    "item": "<strong>Scooping &amp; cleaning:</strong> Deep-cleaning the litter boxes, sweeping up stray litter, and wiping down cage surfaces with rescue-approved disinfectants.",
+    "item2": "<strong>Fresh food &amp; water:</strong> Emptying old bowls, washing them, and providing dry and wet food.",
+    "item3": "<strong>Habitat maintenance:</strong> Replacing soiled blankets, organizing the supply cabinet, and refreshing toys.",
+    "item4": "<strong>Socialization &amp; enrichment:</strong> Spending dedicated time playing with, and socializing the cats to help reduce their stress levels.",
+    "item5": "<strong>Health tracking:</strong> Observing and communicating any signs of illness (sneezing, lethargy, changes in appetite)."
+  },
+  "s3": {
+    "label": "Pick your slot",
+    "heading": "types of volunteer shifts",
+    "heading2": "evening cat care shifts",
+    "text": "Please allow up to 2 hours to complete all required care tasks, including feeding, cleaning, refreshing litter boxes, and, of course, spending some quality time with the cats and kittens in the store!",
+    "heading3": "weekend adoption shifts",
+    "text2": "In addition to the normal cat care tasks, help talk to potential adopters and process adoptions."
+  },
+  "s4": {
+    "heading": "ready to apply?",
+    "text": "Please note all volunteers must be 18 or older, and complete the required training. Streetborn’s volunteer program does not sign off on court-ordered or school-required community service hours. By submitting this application, you acknowledge that you are volunteering strictly for personal enrichment and animal welfare."
+  }
+}

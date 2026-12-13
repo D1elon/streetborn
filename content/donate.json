@@ -1,0 +1,30 @@
+{
+  "s1": {
+    "label": "100% community funded",
+    "heading": "support the mission",
+    "text": "We rely entirely on grassroots donations and community support to provide the vetting, food, and care needed to save local cats. Every single dollar you give goes straight toward veterinary bills, food, and supplies for streetborn cats. As an official 501(c)(3) public charity, your financial backing is completely tax-deductible.",
+    "photo": {
+      "image": "assets/img/flea.webp",
+      "alt": "Flea, a Streetborn cat"
+    },
+    "caption": "Flea <3 rest in peace"
+  },
+  "s2": {
+    "label": "The breakdown",
+    "heading": "what your support helps cover",
+    "label2": "Starter kit",
+    "text": "Covers flea/tick preventative, microchip & maybe a churu",
+    "label3": "Care package",
+    "text2": "Supplies an adult foster cat with one month of food & litter",
+    "label4": "Medical clearance",
+    "text3": "Funds core vaccinations, FIV/FELV testing & a vet visit",
+    "label5": "Surgery sponsor",
+    "text4": "Fully cover spaying/neutering & post-surgical care"
+  },
+  "s3": {
+    "label": "Other ways to chip in",
+    "heading": "money’s tight? same.",
+    "text": "Buy a shirt (100% of proceeds go to the cats), open your home to a foster, or give a few hours a week.",
+    "text2": "Streetborn Cat Rescue, Inc. is a registered 501(c)(3) tax-exempt public charity and a Virginia nonstock corporation. Federal EIN: <strong>42-4170854</strong>. Official financial documentation is available upon written request from the Virginia Department of Agriculture and Consumer Services (VDACS)."
+  }
+}

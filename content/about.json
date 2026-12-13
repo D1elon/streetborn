@@ -1,0 +1,44 @@
+{
+  "s1": {
+    "label": "About Streetborn",
+    "heading": "the mission",
+    "text": "Streetborn is a small foster-based cat rescue based in RVA.",
+    "text2": "We believe in the power of community, neighbors, and friends coming together to save local cats."
+  },
+  "s2": {
+    "heading": "fostering saves lives.",
+    "text": "Opening your home to a cat in need is a direct action that saves a life & strengthens our community. Together, we have the power to protect vulnerable cats before they run out of options.",
+    "heading2": "spaying & neutering saves lives.",
+    "text2": "Fixing cats through proactive vetting & TNR programs is the most effective way to end the overpopulation crisis. By supporting every tool available, including critical spayborts, we can prevent endless cycles of suffering. Check out these local spay & neuter clinics for more information.",
+    "heading3": "education saves lives.",
+    "text3": "Challenging stigmas is a vital step toward expanding the number of safe homes for cats in RVA. By educating our community on the value of adult, FIV+, FELV+, and medically complex cats, we can replace fear with facts and open doors for animals who are routinely overlooked."
+  },
+  "s3": {
+    "photo": {
+      "image": "assets/img/about.webp",
+      "alt": "A Streetborn rescue cat"
+    },
+    "label": "How we operate",
+    "heading": "our ethical commitment",
+    "text": "Our commitment to ethics extends beyond the cats. Rescue is only sustainable when people are treated with the same compassion we show animals. We intentionally foster a culture of kindness, honesty, respect, and collaboration where volunteers, fosters, adopters, donors, and community members are valued, heard, and appreciated.",
+    "text2": "This same radical inclusivity dictates how we save lives. Because we are a deliberately small, purely volunteer-run organization, our intake capacity is strictly limited by the open foster spaces we have available. However, within those spaces, we do not cherry-pick. We take in cats of all ages, colors, and genders based entirely on our current headcount limits. To us, no single cat is more important or valuable than the next. Stray adults, bottle-baby kittens, and FIV+ felines are all equally important, equally valued, and entirely worthy of a safe place to land."
+  },
+  "s4": {
+    "label": "The humans",
+    "heading": "meet the board.",
+    "name": "Mattie Mass",
+    "role": "President & Founder",
+    "name2": "Karina Klemz",
+    "role2": "Vice President & Co-founder",
+    "name3": "Jamie Burch",
+    "role3": "Treasurer",
+    "name4": "Claire Sylvain",
+    "role4": "Secretary",
+    "name5": "Kassie Kintzios",
+    "role5": "Director-at-Large",
+    "photo": {
+      "image": "assets/img/board.webp",
+      "alt": "The Streetborn board at an adoption event booth"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "s1": {
+    "label": "Streetborn merch",
+    "heading": "get a sick shirt, save a sick cat.",
+    "text": "100% of all proceeds help Streetborn cats get healthy & find their forever homes.",
+    "photo": {
+      "image": "assets/img/shop-hero.webp",
+      "alt": "An orange and white kitten wrapped in a blue shirt"
+    },
+    "caption": "the reason for the season"
+  },
+  "s2": {
+    "heading": "the lineup",
+    "text": " "
+  },
+  "s3": {
+    "label": "Where the money goes",
+    "heading": "the breakdown",
+    "text": "Every single dollar goes straight toward veterinary bills, food, and supplies for Streetborn cats. Here’s what that looks like.",
+    "label2": "Starter kit",
+    "text2": "Covers flea/tick preventative, microchip & maybe a churu",
+    "label3": "Care package",
+    "text3": "Supplies an adult foster cat with one month of food & litter",
+    "label4": "Medical clearance",
+    "text4": "Funds core vaccinations, FIV/FELV testing & a vet visit",
+    "label5": "Surgery sponsor",
+    "text5": "Fully cover spaying/neutering & post-surgical care",
+    "text6": "Already own every shirt? <a class=\"link\" href=\"donate.html\">Donate directly</a> or <a class=\"link\" href=\"cats.html\">meet the cats you’re funding</a>."
+  }
+}

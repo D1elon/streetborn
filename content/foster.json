@@ -1,0 +1,28 @@
+{
+  "s1": {
+    "label": "Join the fosters",
+    "heading": "foster 101"
+  },
+  "s2": {
+    "label": "The why",
+    "heading": "why foster for Streetborn?",
+    "text": "Fostering is the backbone of our rescue. When every shelter is constantly maxed-out, foster-based rescues like Streetborn give more cats a chance. Most importantly, a home environment gives traumatized, sick, or overlooked cats a quiet place to heal, learn to trust humans, and show their true personalities before adoption.",
+    "text2": "Whether this is your first foster or your fiftieth, we ensure you feel educated, supported, and confident every step of the way. We work with you to matchmake the best foster fit: whether it’s kittens, teens or adults. We provide 24/7 volunteer support, medical oversight, and supplies as needed based on donations. From managing vet visits to marketing your cat for adoption, we handle the logistics so you can focus entirely on providing a safe, healing environment."
+  },
+  "s3": {
+    "label": "Gut check",
+    "heading": "is fostering right for you?",
+    "item": "Do you have a dedicated room like a bathroom or space to put a pop-up or crate for the quarantine period?",
+    "item2": "Is everyone in your household comfortable with fostering?",
+    "item3": "Are all of your personal cats up to date on their vaccinations & spayed or neutered?",
+    "item4": "Can you follow strict cleaning rules, like handwashing & disinfecting, to stop rescue germs from spreading?",
+    "item5": "Are you cool with the daily routine of scooping litter boxes, feeding, administering basic medications, & social time?",
+    "item6": "Are you willing to help transport your foster to medical appointments & adoption events?",
+    "item7": "<strong>Kittens are gross.</strong> Are you prepared to clean up various bodily fluids, potentially in large volumes?",
+    "item8": "Are you prepared to fall in love with a cat, & ready to hand them over to an approved adopter when they land their forever home?"
+  },
+  "s4": {
+    "heading": "ready to take the leap?",
+    "text": "Fill out the fostering application to set up a conversation!"
+  }
+}

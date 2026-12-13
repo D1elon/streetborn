@@ -11,9 +11,17 @@ Each page file starts with a header block:
     scripts: cats            (optional, comma separated -> assets/js/<name>.js)
     ---
 
+Editable words and photos live in content/<page>.json (that is what the CMS edits, see
+.pages.yml). In a page template, data-edit="s1.heading" marks the element whose text comes
+from that file, data-edit-html one whose value may contain formatting tags, and
+data-edit-img a photo ({"image": ..., "alt": ...}). The text written in the template is
+only the fallback. After adding or removing markers run: python3 tools/cms.py
+
 Everything in site/ is the deployable website (drop it on Netlify, Cloudflare
 Pages, GitHub Pages, or any static host).
 """
+import html as htmllib
+import json
 import re
 import time
 from pathlib import Path
@@ -31,6 +39,38 @@ def parse(text):
     m = re.match(r"\s*---\n(.*?)\n---\n(.*)", text, re.S)
     meta = dict(re.findall(r"^(\w+):\s*(.*)$", m.group(1), re.M)) if m else {}
     return meta, (m.group(2) if m else text)
+
+
+def fill(body, slug):
+    """Put the words and photos from content/<slug>.json into the elements marked data-edit*."""
+    f = ROOT / "content" / f"{slug}.json"
+    data = json.loads(f.read_text()) if f.exists() else {}
+
+    def look(key):
+        v = data
+        for part in key.split("."):
+            v = v.get(part) if isinstance(v, dict) else None
+        return v
+
+    def text(m):
+        tag, before, raw, key, after, inner = m.groups()
+        v = look(key)
+        if isinstance(v, str) and v.strip():
+            inner = v.strip() if raw else htmllib.escape(v.strip(), quote=False).replace("\n", "<br>")
+        return f"<{tag}{before}{after}>{inner}</{tag}>"
+
+    def img(m):
+        key, attrs = m.groups()
+        v = look(key)
+        if isinstance(v, dict):
+            if v.get("image"):
+                attrs = re.sub(r'src="[^"]*"', lambda _: 'src="%s"' % htmllib.escape(v["image"].lstrip("/")), attrs, count=1)
+            if isinstance(v.get("alt"), str):
+                attrs = re.sub(r'alt="[^"]*"', lambda _: 'alt="%s"' % htmllib.escape(v["alt"]), attrs, count=1)
+        return f"<img {attrs}>"
+
+    body = re.sub(r'<(\w+)([^>]*?) data-edit(-html)?="([^"]+)"([^>]*)>(.*?)</\1>', text, body, flags=re.S)
+    return re.sub(r'<img data-edit-img="([^"]+)" ([^>]*)>', img, body)
 
 
 def split_rise(html):
@@ -65,7 +105,7 @@ def main():
                 .replace("{{site}}", SITE_URL)
                 .replace("{{slug}}", slug)
                 .replace("{{url}}", "" if slug == "index" else f"{slug}.html")
-                .replace("{{content}}", body)
+                .replace("{{content}}", fill(body, slug))
                 .replace("{{scripts}}", scripts)
                 .replace("{{v}}", VERSION))
         # mark the current nav link

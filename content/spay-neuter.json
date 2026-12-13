@@ -1,0 +1,47 @@
+{
+  "s1": {
+    "label": "<a href=\"resources.html\" style=\"text-decoration:none\">Resources</a> / get em’ fixed",
+    "heading": "spay & neuter"
+  },
+  "s2": {
+    "text": "Feline overpopulation cannot be sheltered away. Leaving cats unaltered strains resources, maxes out shelters, and dooms outdoor kittens to an extremely high mortality rate. Sterilization is the only definitive way to stop the crisis at the source.",
+    "text2": "If you see a pregnant street cat, trapping and spaying her immediately breaks the breeding cycle. Neighborhood cats only get fixed when regular community members take individual initiative to trap them. Waiting for someone else means more litters are born into a world where there simply aren’t enough homes for the amount of cats that already exist. Taking action into your own hands is the only definitive way to end the breeding cycle and stop unnecessary suffering.",
+    "text3": "Though some Streetborn members do trap, and have TNRed many cats, we are a foster-based rescue. <strong>We do not operate a TNR trapping program.</strong> Below are low-cost Spay/Neuter clinics in the Richmond, Virginia area. We are always happy to help with advice.",
+    "photo": {
+      "image": "assets/img/spay.webp",
+      "alt": "A community cat"
+    }
+  },
+  "s3": {
+    "label": "Richmond, VA area",
+    "heading": "low-cost clinics",
+    "heading2": "Richmond SPCA // Smoky’s Clinic",
+    "term": "The mission",
+    "detail": "Offers subsidized, low-cost spay and neuter procedures for qualifying low-income pet owners, alongside high-volume community cat surgeries. They also offer humane trap rentals for caregivers with scheduled appointments.",
+    "term2": "Location",
+    "detail2": "2519 Hermitage Rd, Richmond, VA 23220",
+    "term3": "Details",
+    "detail3": "Appointments require pre-qualification forms submitted through their online portal.",
+    "heading3": "Kincheloe South Clinic",
+    "term4": "The mission",
+    "detail4": "High-volume low-cost spay and neuter surgeries specifically targeting community cats and public pets to prevent overpopulation.",
+    "term5": "Location",
+    "detail5": "12300 Farrington Rd, Ashland, VA 23005",
+    "term6": "Details",
+    "detail6": "Schedule spay/neuters conveniently online, including low-cost vaccinations, testing and microchipping. Offers walk-ins most days: check their social media for availability.",
+    "heading4": "Richmond Animal League (RAL) // Loving Clinic",
+    "term7": "The mission",
+    "detail7": "Affordable high-volume surgeries and community cat feral packages (includes surgery, vaccines, and an ear-tip).",
+    "term8": "Location",
+    "detail8": "801 Branchway Rd, Richmond, VA 23236",
+    "term9": "Details",
+    "detail9": "Community cat packages typically include the surgery, core vaccinations, and a mandatory left ear-tip for colony identification.",
+    "heading5": "Prevent A Litter Veterinary Hospital (PAL)",
+    "term10": "The mission",
+    "detail10": "The first all-spay-and-neuter clinic in the state, offering ultra-affordable surgeries and basic preventative vaccinations for cats and dogs regardless of your income structure.",
+    "term11": "Location",
+    "detail11": "3421 W Cary St, Richmond, VA 23221",
+    "term12": "Details",
+    "detail12": "Located right in the heart of Carytown, appointments must be scheduled well in advance due to high volume."
+  }
+}

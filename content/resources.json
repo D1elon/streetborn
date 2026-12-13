@@ -1,0 +1,20 @@
+{
+  "s1": {
+    "label": "Tools & intel",
+    "heading": "resources"
+  },
+  "s2": {
+    "photo": {
+      "image": "assets/img/spay.webp",
+      "alt": ""
+    },
+    "heading": "spaying & neutering in RVA",
+    "text": "Looking for somewhere to get your cats spayed or neutered for an affordable price?",
+    "photo2": {
+      "image": "assets/img/yoshi.webp",
+      "alt": "Yoshi"
+    },
+    "heading2": "Yoshi’s legacy // about FIV",
+    "text2": "Learn all about FIV+ kitties, in loving memory of Yoshi (cutest cat ever)"
+  }
+}

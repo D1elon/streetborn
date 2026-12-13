@@ -1,0 +1,1032 @@
+# Settings for the editor at https://app.pagescms.org  (made by tools/cms.py: edit that, not this file)
+media:
+  - name: photos
+    label: Photos
+    input: site/assets/img
+    output: assets/img
+    categories: [image]
+    rename: safe
+    maxsize: 15MB
+
+settings:
+  content:
+    merge: true
+
+content:
+  - name: events
+    label: Events
+    icon: Calendar03
+    type: file
+    path: site/data/events.json
+    format: json
+    fields:
+      - name: events
+        label: Events
+        description: "Add an event with the + button. Past events move to the 'previously' list on their own, so there is no need to delete them."
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{date}: {title}"
+        fields:
+          - { name: title, label: "Event name", type: string, required: true }
+          - name: date
+            label: Date
+            type: date
+            required: true
+            options:
+              format: yyyy-MM-dd
+          - { name: time, label: "Time", type: string, description: "As you want it shown, e.g. 1–4 p.m." }
+          - { name: where, label: "Where", type: string, description: "Venue name" }
+          - { name: with, label: "Hosted with (optional)", type: string, description: "e.g. Good For Her x Streetborn" }
+          - { name: body, label: "Description", type: text, description: "Leave an empty line between paragraphs." }
+          - name: link
+            label: "Button (optional)"
+            description: "Shows a button on the event, e.g. to buy tickets. Leave both empty for no button."
+            type: object
+            fields:
+              - { name: label, label: "Button text", type: string }
+              - { name: url, label: "Link (https://...)", type: string }
+
+  - name: pages
+    label: Pages
+    type: group
+    items:
+      - name: page-index
+        label: "Home"
+        type: file
+        path: content/index.json
+        format: json
+        fields:
+          - name: s1
+            label: "Part 1: Streetborn is a newly established 501(c)\u2026"
+            type: object
+            fields:
+              - name: text
+                label: "Text"
+                type: text
+          - name: s2
+            label: "Part 2: meet the cats"
+            type: object
+            fields:
+              - name: label
+                label: "Small label"
+                type: string
+              - name: heading
+                label: "Heading"
+                type: string
+          - name: s3
+            label: "Part 3: What we believe"
+            type: object
+            fields:
+              - name: label
+                label: "Small label"
+                type: string
+              - name: text
+                label: "Text"
+                type: text
+                description: "Has formatting code (the bits inside < >). Change the words, leave the code."
+          - name: s4
+            label: "Part 4: pick your move"
+            type: object
+            fields:
+              - name: label
+                label: "Small label"
+                type: string
+              - name: heading
+                label: "Heading"
+                type: string
+              - name: heading2
+                label: "Heading 2"
+                type: string
+              - name: photo
+                label: "Photo"
+                type: object
+                fields:
+                  - { name: image, label: Photo, type: image }
+                  - { name: alt, label: "Describe the photo (for screen readers)", type: string }
+              - name: text
+                label: "Text"
+                type: text
+              - name: heading3
+                label: "Heading 3"
+                type: string
+              - name: photo2
+                label: "Photo 2"
+                type: object
+                fields:
+                  - { name: image, label: Photo, type: image }
+                  - { name: alt, label: "Describe the photo (for screen readers)", type: string }
+              - name: text2
+                label: "Text 2"
+                type: text
+              - name: heading4
+                label: "Heading 4"
+                type: string
+              - name: photo3
+                label: "Photo 3"
+                type: object
+                fields:
+                  - { name: image, label: Photo, type: image }
+                  - { name: alt, label: "Describe the photo (for screen readers)", type: string }
+              - name: text3
+                label: "Text 3"
+                type: text
+          - name: s5
+            label: "Part 5: Streetborn merch"
+            type: object
+            fields:
+              - name: label
+                label: "Small label"
+                type: string
+              - name: text
+                label: "Text"
+                type: text
+          - name: s6
+            label: "Part 6: what your support helps cover"
+            type: object
+            fields:
+              - name: label
+                label: "Small label"
+                type: string
+              - name: heading
+                label: "Heading"
+                type: text
+                description: "Has formatting code (the bits inside < >). Change the words, leave the code."
+              - name: label2
+                label: "Small label 2"
+                type: string
+              - name: text
+                label: "Text"
+                type: string
+              - name: label3
+                label: "Small label 3"
+                type: string
+              - name: text2
+                label: "Text 2"
+                type: string
+              - name: label4
+                label: "Small label 4"
+                type: string
+              - name: text3
+                label: "Text 3"
+                type: string
+              - name: label5
+                label: "Small label 5"
+                type: string
+              - name: text4
+                label: "Text 4"
+                type: string
+      - name: page-cats
+        label: "Cats page"
+        type: file
+        path: content/cats.json
+        format: json
+        fields:
+          - name: s1
+            label: "Part 1: meet the cats"
+            type: object
+            fields:
+              - name: label
+                label: "Small label"
+                type: string
+              - name: heading
+                label: "Heading"
+                type: string
+          - name: s3
+            label: "Part 2: every cat comes fully loaded"
+            type: object
+            fields:
+              - name: label
+                label: "Small label"
+                type: string
+              - name: heading
+                label: "Heading"
+                type: string
+              - name: text
+                label: "Text"
+                type: text
+              - name: term
+                label: "Term"
+                type: string
+              - name: detail
+                label: "Detail"
+                type: string
+              - name: term2
+                label: "Term 2"
+                type: string
+              - name: detail2
+                label: "Detail 2"
+                type: string
+              - name: term3
+                label: "Term 3"
+                type: string
+              - name: detail3
+                label: "Detail 3"
+                type: string
+              - name: term4
+                label: "Term 4"
+                type: string
+              - name: detail4
+                label: "Detail 4"
+                type: string
+              - name: question
+                label: "Question"
+                type: string
+              - name: item
+                label: "List item"
+                type: text
+                description: "Has formatting code (the bits inside < >). Change the words, leave the code."
+              - name: item2
+                label: "List item 2"
+                type: text
+                description: "Has formatting code (the bits inside < >). Change the words, leave the code."
+              - name: item3
+                label: "List item 3"
+                type: text
+                description: "Has formatting code (the bits inside < >). Change the words, leave the code."
+              - name: item4
+                label: "List item 4"
+                type: text
+                description: "Has formatting code (the bits inside < >). Change the words, leave the code."
+              - name: item5
+                label: "List item 5"
+                type: text
+                description: "Has formatting code (the bits inside < >). Change the words, leave the code."
+              - name: question2
+                label: "Question 2"
+                type: string
+              - name: item6
+                label: "List item 6"
+                type: text
+                description: "Has formatting code (the bits inside < >). Change the words, leave the code."
+              - name: item7
+                label: "List item 7"
+                type: text
+                description: "Has formatting code (the bits inside < >). Change the words, leave the code."
+              - name: item8
+                label: "List item 8"
+                type: text
+                description: "Has formatting code (the bits inside < >). Change the words, leave the code."
+              - name: item9
+                label: "List item 9"
+                type: text
+                description: "Has formatting code (the bits inside < >). Change the words, leave the code."
+              - name: item10
+                label: "List item 10"
+                type: text
+                description: "Has formatting code (the bits inside < >). Change the words, leave the code."
+          - name: s4
+            label: "Part 3: still plenty of ways to be a cat person."
+            type: object
+            fields:
+              - name: label
+                label: "Small label"
+                type: string
+              - name: heading
+                label: "Heading"
+                type: string
+      - name: page-shop
+        label: "Shop page"
+        type: file
+        path: content/shop.json
+        format: json
+        fields:
+          - name: s1
+            label: "Part 1: get a sick shirt, save a sick cat."
+            type: object
+            fields:
+              - name: label
+                label: "Small label"
+                type: string
+              - name: heading
+                label: "Heading"
+                type: string
+              - name: text
+                label: "Text"
+                type: text
+              - name: photo
+                label: "Photo"
+                type: object
+                fields:
+                  - { name: image, label: Photo, type: image }
+                  - { name: alt, label: "Describe the photo (for screen readers)", type: string }
+              - name: caption
+                label: "Photo caption"
+                type: string
+          - name: s2
+            label: "Part 2: the lineup"
+            type: object
+            fields:
+              - name: heading
+                label: "Heading"
+                type: string
+              - name: text
+                label: "Text"
+                type: string
+          - name: s3
+            label: "Part 3: the breakdown"
+            type: object
+            fields:
+              - name: label
+                label: "Small label"
+                type: string
+              - name: heading
+                label: "Heading"
+                type: string
+              - name: text
+                label: "Text"
+                type: text
+              - name: label2
+                label: "Small label 2"
+                type: string
+              - name: text2
+                label: "Text 2"
+                type: string
+              - name: label3
+                label: "Small label 3"
+                type: string
+              - name: text3
+                label: "Text 3"
+                type: string
+              - name: label4
+                label: "Small label 4"
+                type: string
+              - name: text4
+                label: "Text 4"
+                type: string
+              - name: label5
+                label: "Small label 5"
+                type: string
+              - name: text5
+                label: "Text 5"
+                type: string
+              - name: text6
+                label: "Text 6"
+                type: text
+                description: "Has formatting code (the bits inside < >). Change the words, leave the code."
+      - name: page-foster
+        label: "Foster"
+        type: file
+        path: content/foster.json
+        format: json
+        fields:
+          - name: s1
+            label: "Part 1: foster 101"
+            type: object
+            fields:
+              - name: label
+                label: "Small label"
+                type: string
+              - name: heading
+                label: "Heading"
+                type: string
+          - name: s2
+            label: "Part 2: why foster for Streetborn?"
+            type: object
+            fields:
+              - name: label
+                label: "Small label"
+                type: string
+              - name: heading
+                label: "Heading"
+                type: string
+              - name: text
+                label: "Text"
+                type: text
+              - name: text2
+                label: "Text 2"
+                type: text
+          - name: s3
+            label: "Part 3: is fostering right for you?"
+            type: object
+            fields:
+              - name: label
+                label: "Small label"
+                type: string
+              - name: heading
+                label: "Heading"
+                type: string
+              - name: item
+                label: "List item"
+                type: text
+              - name: item2
+                label: "List item 2"
+                type: string
+              - name: item3
+                label: "List item 3"
+                type: text
+              - name: item4
+                label: "List item 4"
+                type: text
+              - name: item5
+                label: "List item 5"
+                type: text
+              - name: item6
+                label: "List item 6"
+                type: text
+              - name: item7
+                label: "List item 7"
+                type: text
+                description: "Has formatting code (the bits inside < >). Change the words, leave the code."
+              - name: item8
+                label: "List item 8"
+                type: text
+          - name: s4
+            label: "Part 4: ready to take the leap?"
+            type: object
+            fields:
+              - name: heading
+                label: "Heading"
+                type: string
+              - name: text
+                label: "Text"
+                type: string
+      - name: page-volunteer
+        label: "Volunteer"
+        type: file
+        path: content/volunteer.json
+        format: json
+        fields:
+          - name: s1
+            label: "Part 1: volunteer"
+            type: object
+            fields:
+              - name: label
+                label: "Small label"
+                type: string
+              - name: heading
+                label: "Heading"
+                type: string
+              - name: text
+                label: "Text"
+                type: text
+                description: "Has formatting code (the bits inside < >). Change the words, leave the code."
+              - name: photo
+                label: "Photo"
+                type: object
+                fields:
+                  - { name: image, label: Photo, type: image }
+                  - { name: alt, label: "Describe the photo (for screen readers)", type: string }
+          - name: s2
+            label: "Part 2: what does volunteering at Petco look like?"
+            type: object
+            fields:
+              - name: label
+                label: "Small label"
+                type: string
+              - name: heading
+                label: "Heading"
+                type: string
+              - name: text
+                label: "Text"
+                type: text
+              - name: item
+                label: "List item"
+                type: text
+                description: "Has formatting code (the bits inside < >). Change the words, leave the code."
+              - name: item2
+                label: "List item 2"
+                type: text
+                description: "Has formatting code (the bits inside < >). Change the words, leave the code."
+              - name: item3
+                label: "List item 3"
+                type: text
+                description: "Has formatting code (the bits inside < >). Change the words, leave the code."
+              - name: item4
+                label: "List item 4"
+                type: text
+                description: "Has formatting code (the bits inside < >). Change the words, leave the code."
+              - name: item5
+                label: "List item 5"
+                type: text
+                description: "Has formatting code (the bits inside < >). Change the words, leave the code."
+          - name: s3
+            label: "Part 3: types of volunteer shifts"
+            type: object
+            fields:
+              - name: label
+                label: "Small label"
+                type: string
+              - name: heading
+                label: "Heading"
+                type: string
+              - name: heading2
+                label: "Heading 2"
+                type: string
+              - name: text
+                label: "Text"
+                type: text
+              - name: heading3
+                label: "Heading 3"
+                type: string
+              - name: text2
+                label: "Text 2"
+                type: text
+          - name: s4
+            label: "Part 4: ready to apply?"
+            type: object
+            fields:
+              - name: heading
+                label: "Heading"
+                type: string
+              - name: text
+                label: "Text"
+                type: text
+      - name: page-donate
+        label: "Donate"
+        type: file
+        path: content/donate.json
+        format: json
+        fields:
+          - name: s1
+            label: "Part 1: support the mission"
+            type: object
+            fields:
+              - name: label
+                label: "Small label"
+                type: string
+              - name: heading
+                label: "Heading"
+                type: string
+              - name: text
+                label: "Text"
+                type: text
+              - name: photo
+                label: "Photo"
+                type: object
+                fields:
+                  - { name: image, label: Photo, type: image }
+                  - { name: alt, label: "Describe the photo (for screen readers)", type: string }
+              - name: caption
+                label: "Photo caption"
+                type: text
+                description: "Has formatting code (the bits inside < >). Change the words, leave the code."
+          - name: s2
+            label: "Part 2: what your support helps cover"
+            type: object
+            fields:
+              - name: label
+                label: "Small label"
+                type: string
+              - name: heading
+                label: "Heading"
+                type: string
+              - name: label2
+                label: "Small label 2"
+                type: string
+              - name: text
+                label: "Text"
+                type: string
+              - name: label3
+                label: "Small label 3"
+                type: string
+              - name: text2
+                label: "Text 2"
+                type: string
+              - name: label4
+                label: "Small label 4"
+                type: string
+              - name: text3
+                label: "Text 3"
+                type: string
+              - name: label5
+                label: "Small label 5"
+                type: string
+              - name: text4
+                label: "Text 4"
+                type: string
+          - name: s3
+            label: "Part 3: money\u2019s tight? same."
+            type: object
+            fields:
+              - name: label
+                label: "Small label"
+                type: string
+              - name: heading
+                label: "Heading"
+                type: string
+              - name: text
+                label: "Text"
+                type: text
+              - name: text2
+                label: "Text 2"
+                type: text
+                description: "Has formatting code (the bits inside < >). Change the words, leave the code."
+      - name: page-events
+        label: "Events page (headings)"
+        type: file
+        path: content/events.json
+        format: json
+        fields:
+          - name: s1
+            label: "Part 1: events"
+            type: object
+            fields:
+              - name: label
+                label: "Small label"
+                type: string
+              - name: heading
+                label: "Heading"
+                type: string
+          - name: s3
+            label: "Part 2: Previously"
+            type: object
+            fields:
+              - name: label
+                label: "Small label"
+                type: string
+          - name: s4
+            label: "Part 3: want cats at your thing?"
+            type: object
+            fields:
+              - name: heading
+                label: "Heading"
+                type: string
+              - name: text
+                label: "Text"
+                type: string
+      - name: page-about
+        label: "About"
+        type: file
+        path: content/about.json
+        format: json
+        fields:
+          - name: s1
+            label: "Part 1: the mission"
+            type: object
+            fields:
+              - name: label
+                label: "Small label"
+                type: string
+              - name: heading
+                label: "Heading"
+                type: string
+              - name: text
+                label: "Text"
+                type: string
+              - name: text2
+                label: "Text 2"
+                type: text
+          - name: s2
+            label: "Part 2: fostering saves lives."
+            type: object
+            fields:
+              - name: heading
+                label: "Heading"
+                type: string
+              - name: text
+                label: "Text"
+                type: text
+              - name: heading2
+                label: "Heading 2"
+                type: string
+              - name: text2
+                label: "Text 2"
+                type: text
+              - name: heading3
+                label: "Heading 3"
+                type: string
+              - name: text3
+                label: "Text 3"
+                type: text
+          - name: s3
+            label: "Part 3: our ethical commitment"
+            type: object
+            fields:
+              - name: photo
+                label: "Photo"
+                type: object
+                fields:
+                  - { name: image, label: Photo, type: image }
+                  - { name: alt, label: "Describe the photo (for screen readers)", type: string }
+              - name: label
+                label: "Small label"
+                type: string
+              - name: heading
+                label: "Heading"
+                type: string
+              - name: text
+                label: "Text"
+                type: text
+              - name: text2
+                label: "Text 2"
+                type: text
+          - name: s4
+            label: "Part 4: meet the board."
+            type: object
+            fields:
+              - name: label
+                label: "Small label"
+                type: string
+              - name: heading
+                label: "Heading"
+                type: string
+              - name: name
+                label: "Name"
+                type: string
+              - name: role
+                label: "Role"
+                type: string
+              - name: name2
+                label: "Name 2"
+                type: string
+              - name: role2
+                label: "Role 2"
+                type: string
+              - name: name3
+                label: "Name 3"
+                type: string
+              - name: role3
+                label: "Role 3"
+                type: string
+              - name: name4
+                label: "Name 4"
+                type: string
+              - name: role4
+                label: "Role 4"
+                type: string
+              - name: name5
+                label: "Name 5"
+                type: string
+              - name: role5
+                label: "Role 5"
+                type: string
+              - name: photo
+                label: "Photo"
+                type: object
+                fields:
+                  - { name: image, label: Photo, type: image }
+                  - { name: alt, label: "Describe the photo (for screen readers)", type: string }
+      - name: page-resources
+        label: "Resources"
+        type: file
+        path: content/resources.json
+        format: json
+        fields:
+          - name: s1
+            label: "Part 1: resources"
+            type: object
+            fields:
+              - name: label
+                label: "Small label"
+                type: string
+              - name: heading
+                label: "Heading"
+                type: string
+          - name: s2
+            label: "Part 2: spaying & neutering in RVA"
+            type: object
+            fields:
+              - name: photo
+                label: "Photo"
+                type: object
+                fields:
+                  - { name: image, label: Photo, type: image }
+                  - { name: alt, label: "Describe the photo (for screen readers)", type: string }
+              - name: heading
+                label: "Heading"
+                type: string
+              - name: text
+                label: "Text"
+                type: text
+              - name: photo2
+                label: "Photo 2"
+                type: object
+                fields:
+                  - { name: image, label: Photo, type: image }
+                  - { name: alt, label: "Describe the photo (for screen readers)", type: string }
+              - name: heading2
+                label: "Heading 2"
+                type: string
+              - name: text2
+                label: "Text 2"
+                type: text
+      - name: page-spay-neuter
+        label: "Spay & neuter"
+        type: file
+        path: content/spay-neuter.json
+        format: json
+        fields:
+          - name: s1
+            label: "Part 1: spay & neuter"
+            type: object
+            fields:
+              - name: label
+                label: "Small label"
+                type: text
+                description: "Has formatting code (the bits inside < >). Change the words, leave the code."
+              - name: heading
+                label: "Heading"
+                type: string
+          - name: s2
+            label: "Part 2: Feline overpopulation cannot be sheltere\u2026"
+            type: object
+            fields:
+              - name: text
+                label: "Text"
+                type: text
+              - name: text2
+                label: "Text 2"
+                type: text
+              - name: text3
+                label: "Text 3"
+                type: text
+                description: "Has formatting code (the bits inside < >). Change the words, leave the code."
+              - name: photo
+                label: "Photo"
+                type: object
+                fields:
+                  - { name: image, label: Photo, type: image }
+                  - { name: alt, label: "Describe the photo (for screen readers)", type: string }
+          - name: s3
+            label: "Part 3: low-cost clinics"
+            type: object
+            fields:
+              - name: label
+                label: "Small label"
+                type: string
+              - name: heading
+                label: "Heading"
+                type: string
+              - name: heading2
+                label: "Heading 2"
+                type: string
+              - name: term
+                label: "Term"
+                type: string
+              - name: detail
+                label: "Detail"
+                type: text
+              - name: term2
+                label: "Term 2"
+                type: string
+              - name: detail2
+                label: "Detail 2"
+                type: string
+              - name: term3
+                label: "Term 3"
+                type: string
+              - name: detail3
+                label: "Detail 3"
+                type: text
+              - name: heading3
+                label: "Heading 3"
+                type: string
+              - name: term4
+                label: "Term 4"
+                type: string
+              - name: detail4
+                label: "Detail 4"
+                type: text
+              - name: term5
+                label: "Term 5"
+                type: string
+              - name: detail5
+                label: "Detail 5"
+                type: string
+              - name: term6
+                label: "Term 6"
+                type: string
+              - name: detail6
+                label: "Detail 6"
+                type: text
+              - name: heading4
+                label: "Heading 4"
+                type: string
+              - name: term7
+                label: "Term 7"
+                type: string
+              - name: detail7
+                label: "Detail 7"
+                type: text
+              - name: term8
+                label: "Term 8"
+                type: string
+              - name: detail8
+                label: "Detail 8"
+                type: string
+              - name: term9
+                label: "Term 9"
+                type: string
+              - name: detail9
+                label: "Detail 9"
+                type: text
+              - name: heading5
+                label: "Heading 5"
+                type: string
+              - name: term10
+                label: "Term 10"
+                type: string
+              - name: detail10
+                label: "Detail 10"
+                type: text
+              - name: term11
+                label: "Term 11"
+                type: string
+              - name: detail11
+                label: "Detail 11"
+                type: string
+              - name: term12
+                label: "Term 12"
+                type: string
+              - name: detail12
+                label: "Detail 12"
+                type: text
+      - name: page-fiv
+        label: "FIV"
+        type: file
+        path: content/fiv.json
+        format: json
+        fields:
+          - name: s1
+            label: "Part 1: all about FIV"
+            type: object
+            fields:
+              - name: label
+                label: "Small label"
+                type: text
+                description: "Has formatting code (the bits inside < >). Change the words, leave the code."
+              - name: heading
+                label: "Heading"
+                type: string
+          - name: s2
+            label: "Part 2: Yoshi\u2019s legacy // breaking stigmas"
+            type: object
+            fields:
+              - name: label
+                label: "Small label"
+                type: string
+              - name: text
+                label: "Text"
+                type: text
+              - name: text2
+                label: "Text 2"
+                type: text
+              - name: photo
+                label: "Photo"
+                type: object
+                fields:
+                  - { name: image, label: Photo, type: image }
+                  - { name: alt, label: "Describe the photo (for screen readers)", type: string }
+              - name: caption
+                label: "Photo caption"
+                type: string
+          - name: s3
+            label: "Part 3: what is FIV?"
+            type: object
+            fields:
+              - name: heading
+                label: "Heading"
+                type: string
+              - name: text
+                label: "Text"
+                type: text
+              - name: text2
+                label: "Text 2"
+                type: text
+      - name: page-contact
+        label: "Contact"
+        type: file
+        path: content/contact.json
+        format: json
+        fields:
+          - name: s1
+            label: "Part 1: want to chat?"
+            type: object
+            fields:
+              - name: label
+                label: "Small label"
+                type: string
+              - name: heading
+                label: "Heading"
+                type: string
+              - name: text
+                label: "Text"
+                type: text
+          - name: s2
+            label: "Part 2: Faster answers"
+            type: object
+            fields:
+              - name: label
+                label: "Small label"
+                type: string
+              - name: item
+                label: "List item"
+                type: text
+                description: "Has formatting code (the bits inside < >). Change the words, leave the code."
+              - name: item2
+                label: "List item 2"
+                type: text
+                description: "Has formatting code (the bits inside < >). Change the words, leave the code."
+              - name: item3
+                label: "List item 3"
+                type: text
+                description: "Has formatting code (the bits inside < >). Change the words, leave the code."
+              - name: item4
+                label: "List item 4"
+                type: text
+                description: "Has formatting code (the bits inside < >). Change the words, leave the code."
+              - name: label2
+                label: "Small label 2"
+                type: string

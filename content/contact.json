@@ -1,0 +1,15 @@
+{
+  "s1": {
+    "label": "Say hi",
+    "heading": "want to chat?",
+    "text": "Please give us a few days to get back to you. We are a small, volunteer-run team, and we’re usually busy with a cat-related situation."
+  },
+  "s2": {
+    "label": "Faster answers",
+    "item": "<strong>Want to adopt?</strong> Each cat’s profile has its own application. <a class=\"link\" href=\"cats.html\">Meet the cats →</a>",
+    "item2": "<strong>Want to foster?</strong> <a class=\"link\" href=\"foster.html\">Foster 101 + application →</a>",
+    "item3": "<strong>Want to volunteer?</strong> <a class=\"link\" href=\"volunteer.html\">Shifts + application →</a>",
+    "item4": "<strong>Need a low-cost spay/neuter?</strong> <a class=\"link\" href=\"spay-neuter.html\">RVA clinic list →</a>",
+    "label2": "Find us"
+  }
+}

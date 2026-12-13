@@ -1,0 +1,51 @@
+{
+  "s1": {
+    "text": "Streetborn is a newly established 501(c)3 cat rescue based in Richmond, Virginia. We believe in the power of community, neighbors, and friends coming together to save local cats."
+  },
+  "s2": {
+    "label": "Fresh on the block",
+    "heading": "meet the cats"
+  },
+  "s3": {
+    "label": "What we believe",
+    "text": "To us, no single cat is more important or valuable than the next. Stray adults, bottle-baby kittens, and FIV+ felines are <em>all equally important, equally valued,</em> and entirely worthy of a safe place to land."
+  },
+  "s4": {
+    "label": "Three ways in",
+    "heading": "pick your move",
+    "heading2": "meet the cats",
+    "photo": {
+      "image": "assets/img/home-cats-white.webp",
+      "alt": "A fluffy white kitten with black patches on its nose and ears"
+    },
+    "text": "Looking for a new roommate or just here to see some cute cats? Check out who’s currently available to adopt.",
+    "heading3": "support the cause",
+    "photo2": {
+      "image": "assets/img/home-support.webp",
+      "alt": "A white cat sitting on a sidewalk"
+    },
+    "text2": "We rely entirely on grassroots donations & community support to provide the vetting, food, and care to save cats.",
+    "heading4": "join the fosters",
+    "photo3": {
+      "image": "assets/img/home-foster-kittens.webp",
+      "alt": "A tabby kitten and a black kitten held up together in a foster’s hands"
+    },
+    "text3": "Have a burning desire to scoop litter, hand out forehead kisses, and clean up a lot of mysterious messes?"
+  },
+  "s5": {
+    "label": "Streetborn merch",
+    "text": "100% of all proceeds help Streetborn cats get healthy & find their forever homes."
+  },
+  "s6": {
+    "label": "The breakdown",
+    "heading": "what your support<br>helps cover",
+    "label2": "Starter kit",
+    "text": "Covers flea/tick preventative, microchip & maybe a churu",
+    "label3": "Care package",
+    "text2": "Supplies an adult foster cat with one month of food & litter",
+    "label4": "Medical clearance",
+    "text3": "Funds core vaccinations, FIV/FELV testing & a vet visit",
+    "label5": "Surgery sponsor",
+    "text4": "Fully cover spaying/neutering & post-surgical care"
+  }
+}

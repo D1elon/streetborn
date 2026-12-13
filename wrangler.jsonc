@@ -3,6 +3,8 @@
   // Deploy: npx wrangler deploy   (or connect this repo under Workers & Pages for deploy-on-push)
   "name": "streetborn",
   "compatibility_date": "2026-12-01",
+  // the pages are assembled from src/ + content/ on every deploy (so an edit made in the CMS goes live)
+  "build": { "command": "python3 build.py" },
   "assets": {
     "directory": "./site"
   }

@@ -1,0 +1,35 @@
+{
+  "s1": {
+    "label": "We know what you’re here for…",
+    "heading": "meet the cats"
+  },
+  "s3": {
+    "label": "The fine print (it’s good news)",
+    "heading": "every cat comes fully loaded",
+    "text": "All of our adoptable cats are spayed/neutered, microchipped, treated for parasites, treated monthly with revolution+, tested for FIV/FeLV, and given age-appropriate vaccinations. Our adoption fees help to partially cover vetting & care costs for the rescue.",
+    "term": "Kitten",
+    "detail": "$175",
+    "term2": "Adult cat",
+    "detail2": "$145",
+    "term3": "Two kittens",
+    "detail3": "$300",
+    "term4": "Two adult cats",
+    "detail4": "$250",
+    "question": "Adoption process",
+    "item": "<strong>Browse the kitties:</strong> Scroll up to meet our current adoptable cats. Click on any profile to read their story and learn if they have any specific adoption requirements.",
+    "item2": "<strong>Submit an application:</strong> Found a potential match? Click the application link inside their profile to submit a screening form to Streetborn.",
+    "item3": "<strong>The chat:</strong> We’ll reach out to have a conversation and answer any questions you may have about your potential new family member.",
+    "item4": "<strong>The meet &amp; greet:</strong> Once approved, we will coordinate a casual meet-and-greet at the cat’s current foster home so you can get to know them and make a decision. All of our cats are located in foster homes in the Richmond, Virginia area.",
+    "item5": "<strong>Adopt:</strong> YAY! Pay the adoption fee and fill out the adoption contract. Please schedule a time to bring home your new family member and bring a carrier.",
+    "question2": "Adoption requirements",
+    "item6": "<strong>Age limit:</strong> You must be 18 years or older and provide a valid government-issued photo ID.",
+    "item7": "<strong>Existing pets:</strong> Any cats or dogs currently living in your home must be spayed or neutered and up-to-date on core, age-appropriate vaccinations (Rabies and FVRCP). Please <a class=\"link\" href=\"contact.html\">reach out</a> if you need information on where to get affordable vaccinations done in the Richmond area.",
+    "item8": "<strong>Single kitten syndrome:</strong> Kittens under 1 year old are highly social and must be adopted in pairs or go to a home with an existing young, playful cat or kitten.",
+    "item9": "<strong>Lifestyle restrictions:</strong> Adopters must commit to keeping cats indoors and agree to never declaw them (illegal in Virginia).",
+    "item10": "<strong>The safety net:</strong> If you are ever in a position where you can no longer care for your pet, Streetborn must be contacted to aid with rehoming or to be returned to our rescue network. We consider our alumni to be Streetborn cats for life!"
+  },
+  "s4": {
+    "label": "Can’t adopt right now?",
+    "heading": "still plenty of ways to be a cat person."
+  }
+}
