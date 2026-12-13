@@ -1,5 +1,5 @@
 {
- "synced": 1796673812,
+ "synced": 1797132423,
  "products": [
   {
    "id": 15513622446365,
@@ -1837,7 +1837,7 @@
       "XL"
      ],
      "price": 50.0,
-     "available": true,
+     "available": false,
      "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-hooded-sweatshirt-darkwood-tree-camo-front-6aed43f9a9e2c.jpg?v=1793934337"
     },
     {
@@ -1846,7 +1846,7 @@
       "2XL"
      ],
      "price": 50.0,
-     "available": true,
+     "available": false,
      "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/unisex-heavyweight-hooded-sweatshirt-darkwood-tree-camo-front-6aed43f9a9e2c.jpg?v=1793934337"
     },
     {

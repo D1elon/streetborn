@@ -1,5 +1,5 @@
 {
- "synced": 1796746383,
+ "synced": 1797132422,
  "cats": [
   {
    "id": "STBN-A-1",
@@ -233,48 +233,6 @@
    ]
   },
   {
-   "id": "STBN-A-12",
-   "name": "Lassie",
-   "sex": "Female",
-   "birthday": 1777608000,
-   "intake": 1790969839,
-   "ageGroup": "Adult Cat",
-   "breed": "Domestic Longhair",
-   "color": "White & Brown",
-   "attributes": [
-    "Good with Cats",
-    "Litter Box Trained"
-   ],
-   "photos": [
-    "https://new-s3.shelterluv.com/profile-pictures/bbd23a2f691c7ca27ebf4b03ea81090b/6432f1e8f55e85c4755079c0a53d23ba.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/e97e6f88e1c0cce125b092c96aa66a8b/4f4b46ca89231eb446f771636b473c68.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/42787a9e36df250775dab71ca8e85e22/2e2112adf2d4c30fe6e95b5fbf75665d.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/23c223bc718d12045327f234588025c6/9406f36029748684ba75311ca7b1e2f5.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/3a4657e7a147a00e56081bae687ac3d9/cd3b66c2a3c4d75664a628508206a939.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/e7a83eceb953fb63c733bfe9a7ae59b7/ba1c7c90f6fa9485a2a428ce6a119f0d.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/d2bebb9d65fad4cd90ae43280e56e10c/35067e24d365c2affcc500c7a9710ec5.jpeg"
-   ],
-   "bio": [
-    "Meet Lassie! The 6 month old long-haired tabby.  She was born and rescued from an unmanaged feral colony. Lassie\u2019s outdoor life had made her very scared of the world around her. With patience, playing, and lots of love from both her foster family and feline foster siblings, her true personality has been able to shine. Lassie is the silliest little girl that can play all day, which is the real way to her heart. She loves a wand toy, especially for that initial trust building period. Lassie would do best with a playful cat sibling. Due to her shy nature, she would prefer a home without small children.",
-    "Lassie has been spayed, fully vaccinated, microchipped, fully dewormed/parasite treated, tested negative for FIV/FeLV, and receives monthly Revolution Plus for parasite prevention."
-   ],
-   "fee": "$145.00",
-   "applyUrl": "https://new.shelterluv.com/matchme/adopt/STBN-A-12",
-   "cards": [
-    "assets/cats/b51031c1052be43a-c.webp",
-    "assets/cats/c0bc8be6510957d2-c.webp"
-   ],
-   "thumbs": [
-    "assets/cats/b51031c1052be43a-t.webp",
-    "assets/cats/c0bc8be6510957d2-t.webp",
-    "assets/cats/1a0dfd01e167d4bd-t.webp",
-    "assets/cats/917eda491de70a8f-t.webp",
-    "assets/cats/065a427c9c733e53-t.webp",
-    "assets/cats/5fbaba8c49bc7622-t.webp",
-    "assets/cats/e18a961660f07b29-t.webp"
-   ]
-  },
-  {
    "id": "STBN-A-13",
    "name": "Ferdinand",
    "sex": "Male",
@@ -288,16 +246,25 @@
     "Litter Box Trained"
    ],
    "photos": [
-    "https://new-s3.shelterluv.com/profile-pictures/f2df401faccca0b8d29555b820190076/8280a00e4c44ab67578aab33e0957e07.jpeg"
+    "https://new-s3.shelterluv.com/profile-pictures/195e5e685fb02d871a3654180a81738b/e3ba3d117937acad16d3b2928d17ab97.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/f2df401faccca0b8d29555b820190076/8280a00e4c44ab67578aab33e0957e07.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/670fc0d24e21af83465205121c0c9fbe/cfd3507c13d56bdffa0a74f44c051092.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/b55a5f79b79876edd8fa9a199792dee8/44e9db6c9f3b902ba0d701158de6e2fa.jpeg",
+    "https://new-s3.shelterluv.com/profile-pictures/99d34128baf2e128a796bfa77c8d2fb2/cad036ed089973ffcac2f9f5eb2f4129.jpeg"
    ],
    "bio": [],
    "fee": "$175.00",
    "applyUrl": "https://new.shelterluv.com/matchme/adopt/STBN-A-13",
    "cards": [
+    "assets/cats/9accda3472ecd023-c.webp",
     "assets/cats/9045062afa821204-c.webp"
    ],
    "thumbs": [
-    "assets/cats/9045062afa821204-t.webp"
+    "assets/cats/9accda3472ecd023-t.webp",
+    "assets/cats/9045062afa821204-t.webp",
+    "assets/cats/0d8453496ba1669b-t.webp",
+    "assets/cats/1693c907f3af06b2-t.webp",
+    "assets/cats/f93ca4e47f10867a-t.webp"
    ]
   },
   {
@@ -458,47 +425,6 @@
     "assets/cats/8ddbe4d176d343fc-t.webp",
     "assets/cats/63ecda0ac40c8d7d-t.webp",
     "assets/cats/e7d0c6dd0c0416e7-t.webp"
-   ]
-  },
-  {
-   "id": "STBN-A-27",
-   "name": "Fig",
-   "sex": "Female",
-   "birthday": 1763010000,
-   "intake": 1794863633,
-   "ageGroup": "Adult Cat",
-   "breed": "American Shorthair",
-   "color": "Brown & Black",
-   "attributes": [],
-   "photos": [
-    "https://new-s3.shelterluv.com/profile-pictures/3e61aef4ed97bb8bfffaeec2eb80ee01/d188dc1da792de715d9f6f8ba85cd50e.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/b727dde60fa4de239070f0ec95d40c10/d7dbfd02ffdf86de1773be1a0d96c90c.jpg",
-    "https://new-s3.shelterluv.com/profile-pictures/260d8762892903d91b91a8322a262106/c9172c51c09f323e59aaf713cb41bfa5.jpg",
-    "https://new-s3.shelterluv.com/profile-pictures/b29a9c3eef09d4e023f7d37ecdb12779/09b9cb433419e10671b9ddd9cdbdb8c4.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/7ea1d5dbba0c34c39c5e6ef07041370a/dc2c497c655c7442302b0fda1a916f8c.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/10082c1cd418823d8f2f90257febe47e/265705bb11a94013c7ae6342dc21d0cb.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/b8e4983bfb05362b32c1c439dd162cfd/5d8390fc06c6d8ecfa4f0f75ccf99c4d.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/842f16b74dc01ed6541297ca268f39bf/ee171291349640884fbd95d5950cbf85.jpeg"
-   ],
-   "bio": [
-    "Meet Fig! She is a one year old spotted tabby. She is super curious, loving, easy going and confident. Figgy loves being near her foster family at all times and will happily follow you around, being a constant companion. She is a talkative girl and will 100% meow back at you. She loves looking out the window and playing with toys or chasing the little red laser.",
-    "Fig does great with other cats, dogs, and children."
-   ],
-   "fee": "$145.00",
-   "applyUrl": "https://new.shelterluv.com/matchme/adopt/STBN-A-27",
-   "cards": [
-    "assets/cats/1cfe967108b54e54-c.webp",
-    "assets/cats/eeeb2631ed4c089d-c.webp"
-   ],
-   "thumbs": [
-    "assets/cats/1cfe967108b54e54-t.webp",
-    "assets/cats/eeeb2631ed4c089d-t.webp",
-    "assets/cats/df9bd1e8054c7e41-t.webp",
-    "assets/cats/f3028f9d4ad1e13d-t.webp",
-    "assets/cats/39d04451bc77a74b-t.webp",
-    "assets/cats/32740438f717956c-t.webp",
-    "assets/cats/5502c117d91ae1eb-t.webp",
-    "assets/cats/d9ee8171b17ee603-t.webp"
    ]
   },
   {

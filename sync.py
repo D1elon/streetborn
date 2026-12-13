@@ -109,6 +109,20 @@ def make_thumbs(cats):
     print(f"thumbnails: {made} new, {len(keep)} files kept, {len(stale)} old ones removed")
 
 
+def save(name, key, items):
+    """Write site/data/<name> only when the list itself changed, so the hourly job
+    (see .github/workflows/sync.yml) publishes nothing when nothing is new."""
+    path = OUT / name
+    try:
+        if json.loads(path.read_text()).get(key) == json.loads(json.dumps(items)):
+            print(f"{name}: no change")
+            return
+    except (OSError, ValueError):
+        pass
+    path.write_text(json.dumps({"synced": int(time.time()), key: items}, indent=1))
+    print(f"{name}: updated")
+
+
 def clean_bio(raw):
     """Shelterluv bios are HTML-ish text. Return a list of plain paragraphs."""
     text = html.unescape(raw or "")
@@ -149,7 +163,7 @@ def sync_cats():
         print(f"  cat: {a['name']}")
         time.sleep(0.4)
     make_thumbs(cats)
-    (OUT / "cats.json").write_text(json.dumps({"synced": int(time.time()), "cats": cats}, indent=1))
+    save("cats.json", "cats", cats)
     print(f"{len(cats)} cats")
 
 
@@ -181,7 +195,7 @@ def sync_products():
                 "image": (v.get("featured_image") or {}).get("src") or images.get(v.get("image_id")),
             } for v in p["variants"]],
         })
-    (OUT / "products.json").write_text(json.dumps({"synced": int(time.time()), "products": products}, indent=1))
+    save("products.json", "products", products)
     print(f"{len(products)} products")
 
 
