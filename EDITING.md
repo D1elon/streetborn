@@ -40,6 +40,27 @@ Change the words around it and leave the code alone.
 Phone photos are fine. They are shrunk automatically. The site crops each photo to fit its frame,
 so keep the important part near the middle.
 
+## Messages from the contact form
+
+When someone fills in the form on the Contact page, the message is emailed to **hello@streetborn.org**.
+That address is a group: everyone in the group gets a copy in their own inbox. Hit **Reply** to answer
+the person directly.
+
+### Keep them out of your main inbox (Gmail, one-time setup, on a computer)
+
+1. In Gmail, click the **sliders icon** at the right end of the search bar.
+2. In the **To** box type `hello@streetborn.org`, then click **Create filter** (bottom of the box).
+3. Tick **Skip the Inbox (Archive it)**.
+4. Tick **Apply the label**, open the menu next to it, choose **New label...**, and name it
+   `Website messages`.
+5. Tick **Never send it to Spam**, so a real message is never lost.
+6. Optional: tick **Also apply filter to matching conversations** to tidy up ones you already have.
+7. Click **Create filter**.
+
+From then on, form messages skip the inbox and wait under **Website messages** in the left-hand list
+(you may need to click **More** to see it). The label shows a bold number when there is something
+unread. To undo this: Settings (gear) > See all settings > Filters and Blocked Addresses > delete.
+
 ## Good to know
 
 - **Nothing can break permanently.** Every save is recorded, and any change can be undone. If something
