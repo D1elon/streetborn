@@ -41,9 +41,8 @@ Then open http://localhost:4173
   shop.streetborn.org. No API keys anywhere.
 - **Events** — `site/data/events.json`, edited through the editor (below). Past events move to "previously" on their own.
 - **Donate** — links to Givebutter / Chewy / Amazon wishlists, same as before.
-- **Contact form** — posts to a Google Apps Script in Streetborn's Google Workspace, which emails the
-  rescue's inbox and logs each message in a Sheet. The script and its set-up steps are in
-  `tools/contact-form.gs`; its URL goes in `site/assets/js/contact.js` (`ENDPOINT`).
+- **Contact form** — sent through Web3Forms, which emails each message to the rescue's inbox. Its public
+  access key goes in `site/assets/js/contact.js` (`ACCESS_KEY`).
 
 `.github/workflows/sync.yml` runs `python3 sync.py` every hour and publishes when the cats or the merch
 changed, so new products and updated bios appear on their own. You can also run it by hand.
