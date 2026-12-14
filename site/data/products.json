@@ -1,5 +1,5 @@
 {
- "synced": 1797188970,
+ "synced": 1797270220,
  "products": [
   {
    "id": 15513622446365,
@@ -438,7 +438,7 @@
       "L"
      ],
      "price": 30.0,
-     "available": false,
+     "available": true,
      "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/boxy-fit-tee-black-front-6aecfe2ca90d6.jpg?v=1793916469"
     },
     {
@@ -1961,7 +1961,7 @@
       "S"
      ],
      "price": 30.0,
-     "available": false,
+     "available": true,
      "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/boxy-fit-tee-white-front-6ae27e24c73e8.jpg?v=1793228346"
     },
     {
@@ -1971,7 +1971,7 @@
       "M"
      ],
      "price": 30.0,
-     "available": false,
+     "available": true,
      "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/boxy-fit-tee-white-front-6ae27e24c73e8.jpg?v=1793228346"
     },
     {
