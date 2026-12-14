@@ -5,7 +5,7 @@ You don't need to touch any code. Almost everything updates itself, and the rest
 | What | Where you change it | When it shows on the site |
 |---|---|---|
 | Adoptable cats | Shelterluv, same as always | Right away (bios and fees within the hour) |
-| Merch | Shopify, same as always | Within the hour |
+| Merch | Shopify, same as always | Within a few minutes |
 | Events | The editor → **Events** | About a minute after you save |
 | Words and photos on a page | The editor → **Pages** | About a minute after you save |
 

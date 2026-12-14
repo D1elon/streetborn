@@ -36,7 +36,9 @@ Then open http://localhost:4173
 - **Cats** — `sync.py` pulls every adoptable cat (photos, bio, fee, application link) from the rescue's
   public Shelterluv feed into `site/data/cats.json`. In the browser the site also checks the live feed,
   so adopted cats drop off and new cats appear without a rebuild. Applications still go through Shelterluv.
-- **Shop** — `sync.py` pulls the Shopify catalogue into `site/data/products.json`. Visitors pick a
+- **Shop** — `sync.py` pulls the Shopify catalogue into `site/data/products.json`. In the browser the site
+  reads the live catalogue from Shopify first (kept 5 minutes per tab) and only falls back to that saved copy
+  if Shopify is slow or rate-limits. Visitors pick a
   size/color and add to a bag on-site; "Checkout" hands the bag to the real Shopify checkout at
   shop.streetborn.org. No API keys anywhere.
 - **Events** — `site/data/events.json`, edited through the editor (below). Past events move to "previously" on their own.

@@ -184,7 +184,44 @@
   };
   let catsP, productsP, liveP;
   const cats = () => (catsP ??= getJSON('data/cats.json').then((d) => d.cats));
-  const products = () => (productsP ??= getJSON('data/products.json').then((d) => d.products));
+  /** Shopify's product feed, reshaped the same way sync.py does it. */
+  const plain = (html) => new DOMParser().parseFromString(html, 'text/html').documentElement.textContent.trim();
+  const fromShopify = (p) => {
+    // keep the pitch + bullet list; drop the giant size-guide tables
+    const body = (p.body_html || '').split('<p><strong class="size-guide-title"')[0];
+    const lines = body.split(/<br\s*\/?>|<\/p>|\n/).map(plain).filter(Boolean);
+    const images = new Map(p.images.map((i) => [i.id, i.src]));
+    return {
+      id: p.id, handle: p.handle, title: p.title, url: `${CONFIG.shop}/products/${p.handle}`,
+      blurb: lines.filter((l) => !l.startsWith('•')),
+      details: lines.filter((l) => l.startsWith('•')).map((l) => l.replace(/^[• ]+/, '').trim()),
+      options: p.options.filter((o) => !(o.name === 'Title' && o.values.length === 1 && o.values[0] === 'Default Title')).map((o) => ({ name: o.name, values: o.values })),
+      images: p.images.map((i) => i.src),
+      variants: p.variants.map((v) => ({
+        id: v.id, options: [v.option1, v.option2, v.option3].filter((o) => o != null),
+        price: parseFloat(v.price), available: !!v.available,
+        image: v.featured_image?.src || images.get(v.image_id) || null,
+      })),
+    };
+  };
+  /** Merch straight from Shopify, so new products, prices and sold-out sizes show without a rebuild.
+      Kept for 5 minutes per tab (Shopify rate-limits bursts). If Shopify is slow or says no,
+      the copy saved by sync.py (data/products.json) is used instead. */
+  const LIVE_KEY = 'sb-products', LIVE_MS = 5 * 60 * 1000;
+  const products = () => (productsP ??= (async () => {
+    const snap = getJSON('data/products.json').then((d) => d.products);
+    snap.catch(() => {});
+    try {
+      const saved = JSON.parse(sessionStorage.getItem(LIVE_KEY) || 'null');
+      if (saved && Date.now() - saved.at < LIVE_MS) return saved.list;
+    } catch { /* no storage: fetch every time */ }
+    try {
+      const list = (await getJSON(`${CONFIG.shop}/products.json?limit=250`, 4000)).products.map(fromShopify);
+      if (!list.length) throw new Error('empty');
+      try { sessionStorage.setItem(LIVE_KEY, JSON.stringify({ at: Date.now(), list })); } catch { /* full or blocked */ }
+      return list;
+    } catch { return snap; }
+  })());
 
   /** Live check against Shelterluv so adopted cats vanish and new arrivals show up
       between site rebuilds. Resolves to a merged list, or null if the feed is unreachable. */
