@@ -438,7 +438,7 @@ details.acc .acc__body{padding-bottom:1.4rem}
 .field label{display:block;font:500 .74rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--pink);margin-bottom:.4rem}
 .field input,.field select,.field textarea{width:100%;background:rgba(255,255,255,.05);border:1.5px solid var(--line);border-radius:10px;color:inherit;font:inherit;padding:.85rem 1rem;transition:border-color .2s,background .2s}
 .field textarea{min-height:150px;resize:vertical}
-.field select option{color:#000}
+.field select option{background:var(--paper);color:var(--ink)}
 .field :focus{outline:0;border-color:var(--pink);background:rgba(255,255,255,.09)}
 .form__note{padding:1rem 1.2rem;border-radius:10px;background:var(--plum);border:1.5px solid var(--pink)}
 
